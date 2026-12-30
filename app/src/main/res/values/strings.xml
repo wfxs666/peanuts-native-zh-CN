@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="not_supported_yet">暂不支持</string> <!-- the shared library and Prepare label -->
+    <!-- Cheats (a game whose profile has cheat files: Game settings › Game options, its Cheat files sheet, and the in-game panel's General tab; Cheats.java, CheatsUi.java) -->
+    <string name="cheats_title">金手指</string>
+    <string name="cheats_caution">游戏存档时，被修改的数值会被保存。</string>
+    <string name="cheats_off">无金手指</string>
+    <string name="cheats_files_title">金手指文件</string>
+    <string name="cheats_files_note">游戏自带的文件，以及你为本游戏的版本导入的 Atmosphère 格式文件</string>
+    <string name="cheats_shipped">%1$s（随应用提供）</string>
+    <string name="cheats_shipped_missing">游戏自带的文件：重新执行「准备」以加入本游戏的包</string>
+    <string name="cheats_import_file">导入金手指文件…</string>
+    <string name="cheats_export">导出金手指…</string>
+    <string name="cheats_import_zip">导入金手指…</string>
+    <string name="cheats_remove">移除</string>
+    <string name="cheats_imported">已导入 %1$s。其金手指将在下次启动后列在游戏内面板中。</string>
+    <string name="cheats_refused">未导入：%1$s</string>
+    <string name="cheats_zip_done">已导入 %1$d 个金手指文件及金手指开关。</string>
+    <string name="cheats_exported">金手指已导出。</string>
+</resources>

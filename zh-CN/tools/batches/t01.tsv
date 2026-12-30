@@ -1,0 +1,200 @@
+# mncf-signature: 
+# mncf-signature: ([a-z0-9-]+) .*
+# mod kits\tformat 1
+# mod kits\tformat 1
+# mod source\tformat 1\n
+# pack fits\tformat 1
+# the .pnk build kit this pack was built with (dev.peanuts.build.PnkStore.identity): id, version, content SHA-256\nkit\t
+# unsigned build kits the player said yes to: SHA-256, title ID\n
+%,d shader%s
+%,d shaders
+%.1f Wh
+%d GB
+%d KB
+%s+0x%X: code written after the end of the code, kept for this build
+%s+0x%X: no unique pattern of up to 64 bytes
+%s+0x%X: the module's bytes there are not its own, so no pattern
+%s+0x%X: the new code branches or refers outside itself, so it fits this build only
+%s+0x%X: the original code refers to another place, so `expect` fits this build only
+%s, %d DLC.\n\nThe app builds the game from your game files. Converting the game's code takes a few minutes, then it makes %s for this phone, %s in the background, best on the charger. You can tap Pause at any time.\n\nNeeds about 1.5 GB of free space, %.1f GB free now.
+', found 
+'s (pack 
+'s macro does not have 1 to 
+'s macro has a pause outside 0 to 
+'s macro has a step that presses nothing
+'s macro holds a step outside 
+'s save so game files are not copied when the save is mounted.
+) differ from the app's list for this game (games/
+) into 
+) with mods, variant 
+), not for 
+), pack 
+), so 
+), so it was not added. The same game can have another title ID in another region or edition, and each needs its own DLC.
+), so it was not taken. The same game can have another title ID in another region or edition, and each needs its own update.
+), so the game files are copied when the save is mounted. Pick a separate folder in Settings › Library › Saves folder, or in this game's Folders › Save folder.
+), your answers and notes, and this phone as the site keeps it:\n
+). Copy or dump the game again, then import it again
+). It is replaced only when the new one is complete: if the import fails or is stopped, the game stays as it is.\n\nKept: your saves, mods and settings, and the built game until the new build replaces it.\n\n
+). Pick a separate folder, or change Settings › Library › Saves folder first.
+). Try again later.
+): the installed .pnk kit of 
+): this app cannot write its pack, so it starts its own build
+); start 
+, :game
+, :pack (the packer)
+, Build anyway
+, Fill draws the game for this screen.
+, Go on anyway
+, Try anyway
+, and no return 
+, and so do 
+, as in Settings
+, below 
+, column 
+, companion 
+, from a file
+, from its kit
+, from the 
+, from the next start
+, importance 
+, in the thread 
+, into 
+, it is 
+, it is already 
+, its cheat file 
+, like yours, and did not run.
+, not DLC for 
+, not for 
+, now.
+, pressed with 
+, pss 
+, ready in 
+, replacing it with the older 
+, so it was not added.
+, so the report about it was not sent.
+, started 
+, the file is 
+, the generic host's limit is DM_PROFILE_MODULES_CAP in engine/peanuts/profile/profile_rt.h.
+, the import needs 
+, the save before is 
+, the signed kit is 
+, then 
+, then the next at once
+, then wait 
+, tried
+, version code 
+, waiting for a press
+, without the DLC 
+, your file is 
+-- FPS
+. About 
+. App 
+. From 
+. Get its signed kit in Settings › App › Build kits, then build it again.
+. Hidden
+. Looked in 
+. Needs internet
+. Recommended for this device
+. Right stick inverted
+. Shown
+. The game's own
+. The number of a file kit is up to the person who made it, so it says nothing about which one is newer.
+. The one before is in the Save timeline.
+. Their saves stayed in 
+. This phone plays each step as a short pulse
+. This phone plays each step as its own tick, click, heavy click, thud or pop; Vibration strength does not change them
+. Update the app, then try again.
+. Your saves folder 
+.pnk or older .zip
+.txt： 
+0.2.3-zh.1 (200301)
+0.2.3-zh.1 200301 cd676cc6d68d
+0.2.3-zh.1 cd676cc6d68d\t
+010055D009F78000 01009BF0072D4000 010003F003A34000 0100187003A36000 0100D9F01D474000
+077302b21a05 / cbe3ef255d8a, translator d8620367e2650772
+1 add-on
+1 controller layout for this game
+1 hour ago
+1 kit could not be downloaded
+1 kit waits
+1 minute ago
+1 ready
+1 test
+1 update
+1% LOW
+1000 ms is 1 second. If the game misses a press, make the hold or the wait longer.
+3d4e8bb1e1e8 cb5a89b39291 d9c33f6111c1 228b73bd10f6 674db0a4ff79
+:  hold 
+: Android drives it
+: Android makes no gamepad of it, asking to use it
+: Prepare not started
+: a new reply
+: capturing
+: choose that driver for the game first.
+: could not be opened
+: fixed in 
+: how it presses
+: it hangs at 
+: its interface is taken
+: no input endpoint
+: not allowed (Android's question was answered no)
+: not downloaded now: 
+: not started
+: nothing is copied.
+: rebuilding shaders
+: saved 
+: shape
+: the newest 
+; older runs in 
+; zerofg: 
+A B X Y L R ZL ZR PLUS MINUS LSTICK RSTICK DUP DDOWN DLEFT DRIGHT LSTICK_UP LSTICK_DOWN LSTICK_LEFT LSTICK_RIGHT RSTICK_UP RSTICK_DOWN RSTICK_LEFT RSTICK_RIGHT SL SR
+A B Z START L R CUP CDOWN CLEFT CRIGHT DUP DDOWN DLEFT DRIGHT
+A build kit is what the app needs to know of a game to build it: its settings, its shader list and its fixes. New games and fixes come as new kits, without an app update. Every kit is signed, and the app checks it before it uses it. A kit from a file that nobody signed asks for your word each time.
+A connected controller before the device's own
+A daily check: a notice when a report gets a reply, a review or a fix
+A game gets its kit when you build it
+A game is running. The companion can change once it is closed.
+A lower frame rate limit makes it run evenly.
+A lower frame rate limit or resolution cools it.
+A lower frame rate limit or resolution helps.
+A lower resolution helps most.
+A number from 
+A page made for this game on the second screen while it plays: a map, stats, items.
+A report waits
+A report was not sent
+A report with the newest log, to peanuts-native.dev
+A short tick as you move through the menu.
+Add a step
+Add support for this game from a .pnk kit file
+Add support for this game from a .pnk kit file without updating or restarting the app.
+Add the game first
+Add to the mod
+Adds frames between the game's own. LSFG needs your Lossless.dll.
+Adds heat, power and battery.
+Adreno 6xx
+Adreno 8xx
+After a build, and updates once a day
+After coming back to the game (from Home, or closing and opening the lid)
+After playing for a while (minutes or hours)
+All buttons at once.
+All tests (
+All tests (1)
+All tests of 
+Also on the bottom screen
+An add-on
+An import of 
+An older kit file
+Android SDK
+Another version of this app made this build. Build the game again
+Apply files to
+Arm width
+Arm's driver
+As fast as last time
+As when a Switch leaves its dock. Some games change at their next scene.
+Asking peanuts-native.dev for a code…
+Asking peanuts-native.dev…
+Attach the log
+Auto hides them while a controller is in use.
+BC textures: most games keep their pictures in BC1 to BC7 formats, which are read as they are; without them those pictures are missing or black
+Based on nxnative by seedds. LSFG from Eden (GPL-3.0). ZeroFG by hy300leosquizz and the ZeroFG contributors (Apache-2.0).

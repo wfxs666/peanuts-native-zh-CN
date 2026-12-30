@@ -1,0 +1,131 @@
+%,d shader%s	%,d 个着色器%s
+%,d shaders	%,d 个着色器
+%s, %d DLC.\n\nThe app builds the game from your game files. Converting the game's code takes a few minutes, then it makes %s for this phone, %s in the background, best on the charger. You can tap Pause at any time.\n\nNeeds about 1.5 GB of free space, %.1f GB free now.	%s，%d 个 DLC。\n\n应用会根据你的游戏文件构建游戏。转换游戏代码需要几分钟，然后为这台手机生成 %s，后台运行%s，最好插着充电器。你可以随时点按暂停。\n\n需要约 1.5 GB 的可用空间，当前可用 %.1f GB。
+'s macro does not have 1 to 	的宏没有 1 到 
+'s macro has a pause outside 0 to 	的宏停顿不在 0 到 
+'s macro has a step that presses nothing	的宏中有一个步骤不按任何按键
+'s macro holds a step outside 	的宏按住步骤的时长超出 
+'s save so game files are not copied when the save is mounted.	的存档，以免挂载存档时复制游戏文件。
+), not for 	），不适用于 
+), so 	），因此未导入游戏。 
+), so it was not added. The same game can have another title ID in another region or edition, and each needs its own DLC.	），因此未添加。同一游戏在其他地区或版本中可能有另一个标题 ID，每个都需要各自的 DLC。
+), so it was not taken. The same game can have another title ID in another region or edition, and each needs its own update.	），因此未采用。同一游戏在其他地区或版本中可能有另一个标题 ID，每个都需要各自的更新。
+), so the game files are copied when the save is mounted. Pick a separate folder in Settings › Library › Saves folder, or in this game's Folders › Save folder.	），因此挂载存档时会复制游戏文件。请在设置 › 资料库 › 存档文件夹中选择单独的文件夹，或在此游戏的文件夹 › 存档文件夹中选择。
+), your answers and notes, and this phone as the site keeps it:\n	）、你的回答和备注，以及站点按现有方式保留的本机信息：\n
+). Copy or dump the game again, then import it again	）。请再次复制或转储游戏，然后重新导入。
+). It is replaced only when the new one is complete: if the import fails or is stopped, the game stays as it is.\n\nKept: your saves, mods and settings, and the built game until the new build replaces it.\n\n	）。仅当新文件完整时才会替换：如果导入失败或被停止，游戏将保持原样。\n\n保留：你的存档、模组和设置，以及已构建的游戏，直到新构建将其替换。\n\n
+). Pick a separate folder, or change Settings › Library › Saves folder first.	）。请选择单独的文件夹，或先更改设置 › 资料库 › 存档文件夹。
+). Try again later.	）。请稍后再试。
+, Fill draws the game for this screen.	，填充会为此屏幕绘制游戏。
+, Go on anyway	，仍然继续
+, and so do 	，同样受影响的还有 
+, as in Settings	，与设置中相同
+, companion 	，伴侣 
+, from a file	，来自文件
+, from its kit	，来自其套件
+, from the 	，来自 
+, from the next start	，从下次启动开始
+, like yours, and did not run.	，与你的一样，但未能运行。
+, not DLC for 	，不是 
+, not for 	，不适用于 
+, now.	，现在。
+, pressed with 	，按下方式： 
+, ready in 	，预计还需 
+, replacing it with the older 	，将用较旧的 
+, so it was not added.	的 DLC，因此未添加。
+, so the report about it was not sent.	，因此未发送相关报告。
+, the file is 	，文件版本为 
+, the signed kit is 	，签名套件为 
+, then 	，然后 
+, then the next at once	，随后立即执行下一步
+, then wait 	，然后等待 
+, tried	，已测试
+, waiting for a press	，等待按键
+, your file is 	，你的文件版本为 
+-- FPS	-- 帧
+. About 	。关于 
+. App 	。应用 
+. From 	。来自 
+. Get its signed kit in Settings › App › Build kits, then build it again.	。请在设置 › 应用 › 构建套件中获取其签名套件，然后重新构建。
+. Hidden	。已隐藏
+. Looked in 	。已查找 
+. Needs internet	。需要联网
+. Recommended for this device	。推荐用于此设备
+. Right stick inverted	。右摇杆已反转
+. Shown	。已显示
+. The game's own	。游戏原本的
+. The number of a file kit is up to the person who made it, so it says nothing about which one is newer.	。文件套件的版本号由制作者自行决定，因此无法据此判断哪个更新。
+. The one before is in the Save timeline.	。上一个存档位于存档时间线中。
+. Their saves stayed in 	。它们的存档仍保存在 
+. This phone plays each step as a short pulse	。这台手机会把每一步播放为一次短脉冲
+. This phone plays each step as its own tick, click, heavy click, thud or pop; Vibration strength does not change them	。这台手机会将每一步分别播放为轻敲、点击、重击、闷响或弹响；震动强度不会改变这些效果
+. Update the app, then try again.	。请更新应用后重试。
+. Your saves folder 	。你的存档文件夹 
+.pnk or older .zip	.pnk 或较旧的 .zip
+1 add-on	1 个追加内容
+1 controller layout for this game	此游戏有 1 个控制器布局
+1 hour ago	1 小时前
+1 kit could not be downloaded	1 个构建套件无法下载
+1 kit waits	1 个套件正在等待
+1 minute ago	1 分钟前
+1 ready	1 个可更新
+1 test	1 项测试
+1 update	1 个更新
+1% LOW	1% 低帧
+1000 ms is 1 second. If the game misses a press, make the hold or the wait longer.	1000 毫秒为 1 秒。如果游戏漏掉了按键，请延长按住或等待的时间。
+:  hold 	：按住 
+: a new reply	：有新回复
+: choose that driver for the game first.	：请先为游戏选择该驱动。
+: fixed in 	：已在以下版本修复： 
+: how it presses	：触发方式
+: nothing is copied.	：不会复制任何内容。
+: saved 	：保存于 
+: shape	：形状
+A build kit is what the app needs to know of a game to build it: its settings, its shader list and its fixes. New games and fixes come as new kits, without an app update. Every kit is signed, and the app checks it before it uses it. A kit from a file that nobody signed asks for your word each time.	构建套件是应用构建游戏时需要了解的信息：游戏的设置、着色器列表和修复内容。新游戏和新修复会以新套件的形式发布，无需更新应用。每个套件都经过签名，应用会在使用前检查。对于来自未经任何人签名的文件的套件，每次使用前都会征求你的确认。
+A connected controller before the device's own	优先使用已连接的手柄，而非设备自带手柄
+A daily check: a notice when a report gets a reply, a review or a fix	每日检查：当报告收到回复、审核意见或修复时通知你
+A game gets its kit when you build it	构建游戏时才会获取其套件
+A game is running. The companion can change once it is closed.	游戏正在运行。关闭游戏后才能更改伴侣。
+A lower frame rate limit makes it run evenly.	降低帧率上限可让运行更平稳。
+A lower frame rate limit or resolution cools it.	降低帧率上限或分辨率可降温。
+A lower frame rate limit or resolution helps.	降低帧率上限或分辨率会有所改善。
+A lower resolution helps most.	降低分辨率效果最明显。
+A number from 	数字范围为 
+A page made for this game on the second screen while it plays: a map, stats, items.	游戏运行时在第二屏幕上显示专为该游戏制作的页面：地图、统计信息、物品。
+A report waits	报告等待发送
+A report was not sent	报告未发送
+A report with the newest log, to peanuts-native.dev	将附有最新日志的报告发送至 peanuts-native.dev
+A short tick as you move through the menu.	浏览菜单时发出短促的轻响。
+Add a step	添加步骤
+Add support for this game from a .pnk kit file	从 .pnk 套件文件添加此游戏的支持
+Add support for this game from a .pnk kit file without updating or restarting the app.	无需更新或重启应用，即可从 .pnk 套件文件添加此游戏的支持。
+Add the game first	请先添加游戏
+Add to the mod	添加到模组
+Adds frames between the game's own. LSFG needs your Lossless.dll.	在游戏自身的帧之间插入帧。LSFG 需要你的 Lossless.dll。
+Adds heat, power and battery.	会增加发热、功耗和耗电。
+Adreno 6xx	Adreno 6xx
+Adreno 8xx	Adreno 8xx
+After a build, and updates once a day	构建后更新，此后每天更新一次
+After coming back to the game (from Home, or closing and opening the lid)	返回游戏后（从主屏幕返回，或合上并重新打开上盖）
+After playing for a while (minutes or hours)	游玩一段时间后（几分钟或几小时）
+All buttons at once.	同时调整所有按钮。
+All tests (	全部测试（
+All tests (1)	全部测试（1）
+All tests of 	全部测试： 
+Also on the bottom screen	也显示在下屏
+An add-on	1 个追加内容
+An import of 	有一个导入任务： 
+An older kit file	较旧的套件文件
+Android SDK	Android SDK
+Another version of this app made this build. Build the game again	这个构建由该应用的另一个版本生成。请重新构建游戏。
+Apply files to	将文件应用到
+Arm width	臂宽
+Arm's driver	Arm 驱动
+As fast as last time	和上次一样快
+As when a Switch leaves its dock. Some games change at their next scene.	与 Switch 离开底座时相同。部分游戏会在下一个场景发生变化。
+Asking peanuts-native.dev for a code…	正在向 peanuts-native.dev 请求代码…
+Asking peanuts-native.dev…	正在询问 peanuts-native.dev…
+Attach the log	附加日志
+Auto hides them while a controller is in use.	使用控制器时自动隐藏。
+BC textures: most games keep their pictures in BC1 to BC7 formats, which are read as they are; without them those pictures are missing or black	BC 纹理：大多数游戏以 BC1 至 BC7 格式保存贴图，这些贴图可直接读取；没有此功能时，贴图会缺失或变黑
+Based on nxnative by seedds. LSFG from Eden (GPL-3.0). ZeroFG by hy300leosquizz and the ZeroFG contributors (Apache-2.0).	基于 seedds 开发的 nxnative。LSFG 来自 Eden（GPL-3.0）。ZeroFG 由 hy300leosquizz 与 ZeroFG 贡献者共同开发（Apache-2.0）。

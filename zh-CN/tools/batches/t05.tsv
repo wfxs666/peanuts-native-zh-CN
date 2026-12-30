@@ -1,0 +1,200 @@
+Wait before the next step
+Waiting for Wi-Fi
+Waiting for the code to be approved…
+Waiting for the game to close
+Waits for the app
+Waits for the game to save.
+What builds your games, up to date
+What builds your games. New ones are not looked for
+What can happen
+What is sent
+What is wrong
+What it can do
+What the app needs to know of this game to build it: its settings, its shader list and its fixes. Kits get better without an app update.
+What this game uses is made ready before its next start, so nothing shows up late because of it. For this game.
+When the game starts, before its title screen
+Where a game's picture sits when it leaves black bars: drag it where you want it. Kept for each screen shape, for all games. In a game, with the companion beside it, Arrange screens moves and resizes both.
+Where do you want to go next?
+Where the game sits on this screen
+Where the menu opens.
+Where the picture sits in the free space of this screen.
+Where you left off
+Whether the companion shows on the second screen, a TV or beside the game while it runs.
+Which button does what in this game.
+Which touch layout this game uses: the one for all games, your own for it, or one its build kit brought. A kit's layout is never changed; editing it makes it yours.
+While building
+While playing
+With game version 
+Won't start
+Write a note for next time
+Writes a test report with your phone, GPU, driver and versions, for others with the same GPU. You send it yourself.
+Yes, start again
+You are back at your save
+You can send a new report with the log
+You have sent no reports yet. Send one from a game's Send, or from Settings, Help, Send log.
+You have this companion already
+You have this kit already
+You keep this one. 
+You played 
+You played it? Help › Report how it runs… on the game's page adds your device.
+You see its updates here. Your file stays on this device, so you can go back.
+You start where the game saved, not at the exact moment of the picture.
+You use 
+You use a kit from a file. The project has checked one for this game now and signed it.
+You use a kit from a file. The signed one is here now.
+You use one from a file. The catalog has a companion for this game now, and the app can check it.
+You use the signed kit now
+Your .zip stays where it is. The app tells you when a signed kit comes out.
+Your file calls itself 
+Your file is not signed. peanuts-kits has a signed kit 
+Your games show here once they are in the library
+Your kit is signed now
+Your note
+Your note for this game. You see it when you come back.
+Your own
+Your own Switch games, built for this device. Five short steps: file access, your keys, your firmware, your games and their updates.
+Your own backup
+Your own vibration
+Your own: 
+Your report about this game is marked fixed in 0.2.3-zh.1, the version you have. Play it, then say whether it works now.
+Your report about this game is marked fixed in the version you have: play it, then say Fixed or Still broken.
+Your report is marked fixed in 0.2.3-zh.1, the version you have. Play it, then say whether it works now.
+Your report is marked fixed in 0.2.3-zh.1: does it work now?
+Your reports on peanuts-native.dev
+Your reports on peanuts-native.dev with their review, replies and the versions that fix them. A fix in the version you have asks you to try again. Shows only in builds with the site link.
+Your reports, their replies and fixes to try
+Your save before you went back
+Your save is as it was. That one could not be brought back.
+Your save is as it was: the start took too long to go back. Pick the save again.
+Your test report
+ZeroFG (built in)
+ZeroFG is built in and needs no file.
+[A-Za-z0-9][A-Za-z0-9._ -]*
+\nFixed in 
+\nHidden on the site
+\nNo log.
+\nNot this game's save: an earlier app version looked in a folder the game does not use
+\nThe log, as 
+\n[Share build log: 
+\n\nAll games of this collection share one save. This changes it for 
+\n\nNot copied (folder also holds game files): 
+\n\nReports you send while this user plays go to that account.
+^Linked as 
+^stage: (.+)$
+` must be a string
+a base game
+a base game and update
+a build folder: 
+a condition of width 
+a few minutes to over half an hour
+a newer app
+a signed kit for a file of yours
+a store of width 
+a table
+a value
+amiibo: 
+an absolute address
+an array
+an inline table
+an update
+app storage
+base game
+battery below 20 % and not charging
+block layout
+build folder
+build folder: 
+build kit 
+build kit: downloading 
+build kit: none downloaded (
+build kit: the .pnk kit 
+build kit: the .pnk kit changed since this build started: its code, shaders and pack are made again
+build kit: the lists for a start's shaders were not kept: 
+build kit: the signed .pnk kit of 
+build kits: the releases' index is not one for 0.2.3-zh.1: kept the one in hand
+build kits: the releases' manifest is not one for 0.2.3-zh.1: kept the one in hand
+build tag
+by you
+cannot define table 
+cd676cc6d68d+dirty (HEAD)
+cheats: switch a source: 
+chip id
+choice list 
+code type %03X
+code type %X
+code type C%X
+companion of 
+companion: 
+compressed dump
+control character 
+cut off
+delegations.toml fetch failed: 
+duplicate key
+error detail
+every update
+expected '
+expected ',' or ']', found 
+expected a digit, found 
+expected a key
+expected a key, found 
+expected a value, found 
+failed (
+fix offered
+format 1
+fps now
+fps on average
+game file
+game folder: 
+game hold note: 
+game wait.
+games wait.
+import: cannot delete 
+import: cannot mark 
+import: compressed files: 
+import: done in 
+import: not needed, the base is a .nup, a dump or a plaintext NSP, used in place
+import: the pack 
+in the first minute
+input: USB controller 
+installed .pnk kit for 
+invalid continuation byte at byte 
+invalid day 
+invalid escape sequence
+invalid hour 
+invalid minute 
+invalid month 
+invalid offset 
+invalid second 
+invalid start byte at byte 
+invalid value 
+it adds 
+it crashed
+it is not signed and brings code patches (patches.tsv) for a game this app has none for: only a signed kit may add them
+it is not signed and changes the game's 
+it is not signed and changes the game's code patches (patches.tsv): only a signed kit may change them
+its colour designs
+its controller layout names no game
+its controller settings were not kept: 
+its editor background
+its end
+its folder
+its frame rate (
+its game.tsv has a control character (U+%04X) that would end a line for the packer
+its game.tsv is not UTF-8 text
+its index row has 
+its job is 
+its other games
+its skin 
+keys inside
+larger than 16 MB
+larger than 256 KiB
+larger than 40 MB
+larger than 8388608 bytes
+left as they are: 
+left out
+libpeanuts_pack.so is missing from this APK, which every build carries (peanuts-docs/development/rust.md): 
+looked in
+made by
+main rtld sdk subsdk0 subsdk1 subsdk2 subsdk3 subsdk4 subsdk5 subsdk6 subsdk7 subsdk8 subsdk9
+main+0x%X already holds those bytes; the patch stays, as the source writes them
+memory level
+mod arguments

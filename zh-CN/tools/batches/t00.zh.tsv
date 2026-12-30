@@ -1,0 +1,137 @@
+ fps limit	 fps 上限
+Controller layout	控制器布局
+Frame generation options	帧生成选项
+How does it run?	运行情况如何？
+Left looks right in games	游戏中向左却向右
+My reports	我的报告
+Report how it runs…	报告运行情况…
+Report updates	报告更新
+Screen filter	屏幕滤镜
+Send log	发送日志
+Send report	发送报告
+Style and position	样式与位置
+The build kit changed: build the game again.	构建套件已更改：请重新构建游戏。
+Up looks down in games	游戏中向上却向下
+ %,d of its %,d shaders could not be made, so some effects may not show. Its build log lists them.	 其着色器有 %,d 个无法制作（共 %,d 个），因此部分效果可能无法显示。构建日志中列出了它们。
+ %,d of the shaders it makes while it runs were not made in the build, so some effects may not show.	 它运行时制作的着色器中，有 %,d 个未在构建时制作，因此部分效果可能无法显示。
+ Another GPU driver may have it: pick one in Settings › GPU driver, then tap Retry.	 其他 GPU 驱动可能支持：请在设置 › GPU 驱动中选择一个，然后点按重试。
+ Dump that file again from your console with a common ticket, then build the game again.	 使用通用 ticket 从你的主机重新转储该文件，然后重新构建游戏。
+ Everything is up to date.	 一切均为最新。
+ GiB；Android SDK 	 GiB；Android SDK 
+ It runs with 	 可配合以下驱动运行： 
+ It took 	 耗时 
+ Its file may hold the update of another region or edition, which has another title ID, or it was replaced since. On the game's page, tap Update and pick this game's own update, or No update, then build again.	 其文件可能包含其他地区或版本（具有不同标题 ID）的更新，也可能此后被替换。请在游戏页面中点按更新，选择此游戏自己的更新或无更新，然后重新构建。
+ MB free, 	 MB 可用， 
+ MB needed)	 MB 需要）
+ Please write under notes what goes wrong.	 请在备注中说明出了什么问题。
+ The app needs the ticket to read the game's data, and it was left out when the file was made. Dump that file again from your console with its ticket, then build the game again.	 应用需要 ticket 才能读取游戏数据，但制作该文件时遗漏了它。请在主机上重新转储包含 ticket 的该文件，然后重新构建游戏。
+ Untested on this game.	 此游戏尚未测试。
+ a second	 每秒
+ again from your game files, with the DLC found now, then builds the game again. It takes about 25 minutes, in the background.\n\nDeleted: the .nup that is there now (	 再次从你的游戏文件中读取（包含目前找到的 DLC），然后重新构建游戏。整个过程在后台进行，大约需要 25 分钟。\n\n已删除：当前的 .nup（
+ and enter the code.	 并输入代码。
+ applies to 	 适用于 
+ are kept)	 个予以保留）
+ are missing. 	 缺失。 
+ build kits, 	 个构建套件， 
+ button changed	 个按键已更改
+ buttons changed	 个按键已更改
+ carries the ABI 	 的 ABI 为 
+ controller layouts for this game	 个适用于此游戏的控制器布局
+ could not be read (	 无法读取（
+ could not be sent.	 无法发送。
+ counts its turbo over a time outside 1 to 	 的连发时间超出了 1 至 
+ declares shader sets but placed no shader_map.tsv	 声明了着色器集，但未放置 shader_map.tsv
+ did not finish, or the file was deleted.	 未完成，或者文件已被删除。
+ folder (	 文件夹（
+ folder overlaps with your saves folder (	 文件夹与你的存档文件夹重叠（
+ for Wi-Fi.	 Wi-Fi。
+ for the same game.	 适用于同一游戏。
+ fps on average	 fps（平均）
+ fps on average this run), 	 fps（本次运行平均）， 
+ fps. From the next start the game decides.	 fps。从下次启动起，由游戏决定。
+ from its exefs folder.\nTechnical: 	 从其 exefs 文件夹中移除。\n技术细节： 
+ has a centre that is neither on nor off	 的中心既不是开启也不是关闭
+ has a shape outside 50 to 150 %	 的形状超出了 50 至 150 % 的范围
+ has a ticket that works only on the console it was made for, so 	 的 ticket 只能用于制作它的主机，因此 
+ has a turbo outside 0 to 	 的连发次数超出了 0 至 
+ has no ticket in it, so 	 中没有 ticket，因此 
+ here, at full game speed.	 帧，并在此以完整游戏速度运行。
+ is DLC for another title (	 是另一标题的 DLC（
+ is a converted layout, not a Peanuts .pnc	 是转换后的布局，而非 Peanuts .pnc
+ is an update for another title (	 是另一标题的更新（
+ is available to install.	 可供安装。
+ is available. A rebuild is required.	 可用。需要重新构建。
+ is available. Rebuilding game code is required.	 可用。需要重新构建游戏代码。
+ is available. Rebuilding shaders is required.	 可用。需要重新构建着色器。
+ is available. The app says after the download if the game has to be built again.	 可用。下载完成后，应用会说明是否需要重新构建游戏。
+ is damaged, so 	 已损坏，因此 
+ is damaged: 	 已损坏： 
+ is gone, and 	 已不存在，而 
+ is installed; this file replaces it.	 已安装；此文件会替换它。
+ is missing its shader map. Reinstall or update the kit, then tap Retry.	 缺少着色器映射。请重新安装或更新套件，然后点按重试。
+ is missing: an update of the pack was stopped part way, or the file was deleted). Prepare again finishes it (a few minutes; shaders are kept).	 缺失：包的更新中途停止了，或者文件已被删除）。请再次准备以完成它（只需几分钟；着色器会保留）。
+ is missing: the rewrite of 	 缺失：重写 
+ is not an update of this game, so 	 不是此游戏的更新，因此 
+ is not built yet. The companion shows once you have built the game.	 尚未构建。构建游戏后，伴侣就会显示。
+ is not in your library yet. The kit is used once you add the game.	 尚未加入你的游戏库。添加游戏后就会使用此套件。
+ is of game 	 所属游戏为 
+ is of version 	 的版本为 
+ is out	 已发布
+ is ready. Close the game first	 已就绪。请先关闭游戏。
+ is ready. No rebuild required.	 已就绪，无需重新构建。
+ is set	 已设置
+ is too large for peanuts-native.dev. The report waits; send a new one with a shorter run's log.	 超出了 peanuts-native.dev 的大小限制。报告会保留；请发送一份附带较短运行日志的新报告。
+ is with its mod now. The game's Mods & Cheats offers it.	 现已包含其模组。游戏的模组与金手指中会提供它。
+ kept this session, the last one 	 个存档已在本会话中保留，最近一次： 
+ kit is ready to install or update.	 个套件已准备好，可以安装或更新。
+ kits are here already and can be used.	 个套件已在此设备上，可以直接使用。
+ kits are on this device (	 个套件已在此设备上（
+ kits are ready to install or update.	 个套件已准备好，可以安装或更新。
+ kits could not be downloaded	 个套件无法下载
+ kits wait	 个套件等待
+ master code	 个主代码
+ minutes ago	 分钟前
+ more than this device has free. 	 超出了此设备的可用空间。 
+ neither stays on after a tap nor does not	 的点按切换设置既不是开启也不是关闭
+ new while playing	 个新着色器（游玩期间）
+ no data). Copy or dump the game again, then import it again.	 没有数据）。请重新复制或转储游戏，然后再次导入。
+ of its parts has	 个部分中有 1 个
+ of its parts have	 个部分都
+ of kits.	 的套件。
+ of the parts the split read have no data (first: 	 个已读取的部分没有数据（首个： 
+ off, or remove 	 停用，或将 
+ on game version 	 在游戏版本 
+ on this device	 个已在此设备上
+ on your GPU	 在你的 GPU 上
+ once, then 	 首次下载后， 
+ or newer	 或更高版本
+ or newer.	 或更高版本。
+ overlaps with the game files (	 与游戏文件重叠（
+ played by one tap	 可通过单次点按执行
+ presses a second	 次/秒
+ require a newer app version.	 个需要更高版本的应用。
+ requires a newer app version.	 个需要更高版本的应用。
+ rows in game.tsv, which change the game's code or write into its memory: only a signed kit may change them	 在 game.tsv 中的行，它们会更改游戏的代码或写入游戏内存：只有已签名的套件才能更改它们
+ signed kits for files of yours	 个用于你的文件的已签名套件
+ so game files were not copied; copy them manually or pick a separate save folder for each game.	 因此游戏文件未被复制；请手动复制它们，或为每个游戏选择单独的存档文件夹。
+ stays as it is	 保持原样
+ stays on this device, and you can go back to it under its versions.	 仍会留在此设备上，你可以在它的版本列表中切换回它。
+ stopped. A game file is damaged: 	 已停止。游戏文件已损坏： 
+ takes the place of 	 将取代 
+ than last time	 （与上次相比）
+ times while building 	 次，当时正在构建 
+ to play it. Your saves are kept, and what did not change is not made again.	 才能游玩。你的存档会保留，未更改的内容不会重新制作。
+ until you tap it again	 直到再次点按它为止
+ updates metadata only. No rebuild required.	 仅更新元数据。无需重新构建。
+ updating to 	 正在更新至 
+ uses kit 	 将使用套件 
+ uses the kit from the file.	 将使用该文件中的构建套件。
+ waits for app 	 正在等待应用 
+ waits for the next app	 正在等待下一版应用
+ was not sent: 	 未发送： 
+ were ready before the start, 	 个已在启动前准备好， 
+ while you hold it	 按住期间
+ with another driver	 在其他驱动上
+ with game version 	 ，游戏版本为 
+ with its mods	 并启用其模组
+ yet. Build takes 	 尚未包含。再次导入时会将其纳入，构建需要 

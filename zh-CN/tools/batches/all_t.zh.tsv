@@ -1,0 +1,1076 @@
+ fps limit	 fps 上限
+Controller layout	控制器布局
+Frame generation options	帧生成选项
+How does it run?	运行情况如何？
+Left looks right in games	游戏中向左却向右
+My reports	我的报告
+Report how it runs…	报告运行情况…
+Report updates	报告更新
+Screen filter	屏幕滤镜
+Send log	发送日志
+Send report	发送报告
+Style and position	样式与位置
+The build kit changed: build the game again.	构建套件已更改：请重新构建游戏。
+Up looks down in games	游戏中向上却向下
+ %,d of its %,d shaders could not be made, so some effects may not show. Its build log lists them.	 其着色器有 %,d 个无法制作（共 %,d 个），因此部分效果可能无法显示。构建日志中列出了它们。
+ %,d of the shaders it makes while it runs were not made in the build, so some effects may not show.	 它运行时制作的着色器中，有 %,d 个未在构建时制作，因此部分效果可能无法显示。
+ Another GPU driver may have it: pick one in Settings › GPU driver, then tap Retry.	 其他 GPU 驱动可能支持：请在设置 › GPU 驱动中选择一个，然后点按重试。
+ Dump that file again from your console with a common ticket, then build the game again.	 使用通用 ticket 从你的主机重新转储该文件，然后重新构建游戏。
+ Everything is up to date.	 一切均为最新。
+ GiB；Android SDK 	 GiB；Android SDK 
+ It runs with 	 可配合以下驱动运行： 
+ It took 	 耗时 
+ Its file may hold the update of another region or edition, which has another title ID, or it was replaced since. On the game's page, tap Update and pick this game's own update, or No update, then build again.	 其文件可能包含其他地区或版本（具有不同标题 ID）的更新，也可能此后被替换。请在游戏页面中点按更新，选择此游戏自己的更新或无更新，然后重新构建。
+ MB free, 	 MB 可用， 
+ MB needed)	 MB 需要）
+ Please write under notes what goes wrong.	 请在备注中说明出了什么问题。
+ The app needs the ticket to read the game's data, and it was left out when the file was made. Dump that file again from your console with its ticket, then build the game again.	 应用需要 ticket 才能读取游戏数据，但制作该文件时遗漏了它。请在主机上重新转储包含 ticket 的该文件，然后重新构建游戏。
+ Untested on this game.	 此游戏尚未测试。
+ a second	 每秒
+ again from your game files, with the DLC found now, then builds the game again. It takes about 25 minutes, in the background.\n\nDeleted: the .nup that is there now (	 再次从你的游戏文件中读取（包含目前找到的 DLC），然后重新构建游戏。整个过程在后台进行，大约需要 25 分钟。\n\n已删除：当前的 .nup（
+ and enter the code.	 并输入代码。
+ applies to 	 适用于 
+ are kept)	 个予以保留）
+ are missing. 	 缺失。 
+ build kits, 	 个构建套件， 
+ button changed	 个按键已更改
+ buttons changed	 个按键已更改
+ carries the ABI 	 的 ABI 为 
+ controller layouts for this game	 个适用于此游戏的控制器布局
+ could not be read (	 无法读取（
+ could not be sent.	 无法发送。
+ counts its turbo over a time outside 1 to 	 的连发时间超出了 1 至 
+ declares shader sets but placed no shader_map.tsv	 声明了着色器集，但未放置 shader_map.tsv
+ did not finish, or the file was deleted.	 未完成，或者文件已被删除。
+ folder (	 文件夹（
+ folder overlaps with your saves folder (	 文件夹与你的存档文件夹重叠（
+ for Wi-Fi.	 Wi-Fi。
+ for the same game.	 适用于同一游戏。
+ fps on average	 fps（平均）
+ fps on average this run), 	 fps（本次运行平均）， 
+ fps. From the next start the game decides.	 fps。从下次启动起，由游戏决定。
+ from its exefs folder.\nTechnical: 	 从其 exefs 文件夹中移除。\n技术细节： 
+ has a centre that is neither on nor off	 的中心既不是开启也不是关闭
+ has a shape outside 50 to 150 %	 的形状超出了 50 至 150 % 的范围
+ has a ticket that works only on the console it was made for, so 	 的 ticket 只能用于制作它的主机，因此 
+ has a turbo outside 0 to 	 的连发次数超出了 0 至 
+ has no ticket in it, so 	 中没有 ticket，因此 
+ here, at full game speed.	 帧，并在此以完整游戏速度运行。
+ is DLC for another title (	 是另一标题的 DLC（
+ is a converted layout, not a Peanuts .pnc	 是转换后的布局，而非 Peanuts .pnc
+ is an update for another title (	 是另一标题的更新（
+ is available to install.	 可供安装。
+ is available. A rebuild is required.	 可用。需要重新构建。
+ is available. Rebuilding game code is required.	 可用。需要重新构建游戏代码。
+ is available. Rebuilding shaders is required.	 可用。需要重新构建着色器。
+ is available. The app says after the download if the game has to be built again.	 可用。下载完成后，应用会说明是否需要重新构建游戏。
+ is damaged, so 	 已损坏，因此 
+ is damaged: 	 已损坏： 
+ is gone, and 	 已不存在，而 
+ is installed; this file replaces it.	 已安装；此文件会替换它。
+ is missing its shader map. Reinstall or update the kit, then tap Retry.	 缺少着色器映射。请重新安装或更新套件，然后点按重试。
+ is missing: an update of the pack was stopped part way, or the file was deleted). Prepare again finishes it (a few minutes; shaders are kept).	 缺失：包的更新中途停止了，或者文件已被删除）。请再次准备以完成它（只需几分钟；着色器会保留）。
+ is missing: the rewrite of 	 缺失：重写 
+ is not an update of this game, so 	 不是此游戏的更新，因此 
+ is not built yet. The companion shows once you have built the game.	 尚未构建。构建游戏后，伴侣就会显示。
+ is not in your library yet. The kit is used once you add the game.	 尚未加入你的游戏库。添加游戏后就会使用此套件。
+ is of game 	 所属游戏为 
+ is of version 	 的版本为 
+ is out	 已发布
+ is ready. Close the game first	 已就绪。请先关闭游戏。
+ is ready. No rebuild required.	 已就绪，无需重新构建。
+ is set	 已设置
+ is too large for peanuts-native.dev. The report waits; send a new one with a shorter run's log.	 超出了 peanuts-native.dev 的大小限制。报告会保留；请发送一份附带较短运行日志的新报告。
+ is with its mod now. The game's Mods & Cheats offers it.	 现已包含其模组。游戏的模组与金手指中会提供它。
+ kept this session, the last one 	 个存档已在本会话中保留，最近一次： 
+ kit is ready to install or update.	 个套件已准备好，可以安装或更新。
+ kits are here already and can be used.	 个套件已在此设备上，可以直接使用。
+ kits are on this device (	 个套件已在此设备上（
+ kits are ready to install or update.	 个套件已准备好，可以安装或更新。
+ kits could not be downloaded	 个套件无法下载
+ kits wait	 个套件等待
+ master code	 个主代码
+ minutes ago	 分钟前
+ more than this device has free. 	 超出了此设备的可用空间。 
+ neither stays on after a tap nor does not	 的点按切换设置既不是开启也不是关闭
+ new while playing	 个新着色器（游玩期间）
+ no data). Copy or dump the game again, then import it again.	 没有数据）。请重新复制或转储游戏，然后再次导入。
+ of its parts has	 个部分中有 1 个
+ of its parts have	 个部分都
+ of kits.	 的套件。
+ of the parts the split read have no data (first: 	 个已读取的部分没有数据（首个： 
+ off, or remove 	 停用，或将 
+ on game version 	 在游戏版本 
+ on this device	 个已在此设备上
+ on your GPU	 在你的 GPU 上
+ once, then 	 首次下载后， 
+ or newer	 或更高版本
+ or newer.	 或更高版本。
+ overlaps with the game files (	 与游戏文件重叠（
+ played by one tap	 可通过单次点按执行
+ presses a second	 次/秒
+ require a newer app version.	 个需要更高版本的应用。
+ requires a newer app version.	 个需要更高版本的应用。
+ rows in game.tsv, which change the game's code or write into its memory: only a signed kit may change them	 在 game.tsv 中的行，它们会更改游戏的代码或写入游戏内存：只有已签名的套件才能更改它们
+ signed kits for files of yours	 个用于你的文件的已签名套件
+ so game files were not copied; copy them manually or pick a separate save folder for each game.	 因此游戏文件未被复制；请手动复制它们，或为每个游戏选择单独的存档文件夹。
+ stays as it is	 保持原样
+ stays on this device, and you can go back to it under its versions.	 仍会留在此设备上，你可以在它的版本列表中切换回它。
+ stopped. A game file is damaged: 	 已停止。游戏文件已损坏： 
+ takes the place of 	 将取代 
+ than last time	 （与上次相比）
+ times while building 	 次，当时正在构建 
+ to play it. Your saves are kept, and what did not change is not made again.	 才能游玩。你的存档会保留，未更改的内容不会重新制作。
+ until you tap it again	 直到再次点按它为止
+ updates metadata only. No rebuild required.	 仅更新元数据。无需重新构建。
+ updating to 	 正在更新至 
+ uses kit 	 将使用套件 
+ uses the kit from the file.	 将使用该文件中的构建套件。
+ waits for app 	 正在等待应用 
+ waits for the next app	 正在等待下一版应用
+ was not sent: 	 未发送： 
+ were ready before the start, 	 个已在启动前准备好， 
+ while you hold it	 按住期间
+ with another driver	 在其他驱动上
+ with game version 	 ，游戏版本为 
+ with its mods	 并启用其模组
+ yet. Build takes 	 尚未包含。再次导入时会将其纳入，构建需要 
+%,d shader%s	%,d 个着色器%s
+%,d shaders	%,d 个着色器
+%s, %d DLC.\n\nThe app builds the game from your game files. Converting the game's code takes a few minutes, then it makes %s for this phone, %s in the background, best on the charger. You can tap Pause at any time.\n\nNeeds about 1.5 GB of free space, %.1f GB free now.	%s，%d 个 DLC。\n\n应用会根据你的游戏文件构建游戏。转换游戏代码需要几分钟，然后为这台手机生成 %s，后台运行%s，最好插着充电器。你可以随时点按暂停。\n\n需要约 1.5 GB 的可用空间，当前可用 %.1f GB。
+'s macro does not have 1 to 	的宏没有 1 到 
+'s macro has a pause outside 0 to 	的宏停顿不在 0 到 
+'s macro has a step that presses nothing	的宏中有一个步骤不按任何按键
+'s macro holds a step outside 	的宏按住步骤的时长超出 
+'s save so game files are not copied when the save is mounted.	的存档，以免挂载存档时复制游戏文件。
+), not for 	），不适用于 
+), so 	），因此未导入游戏。 
+), so it was not added. The same game can have another title ID in another region or edition, and each needs its own DLC.	），因此未添加。同一游戏在其他地区或版本中可能有另一个标题 ID，每个都需要各自的 DLC。
+), so it was not taken. The same game can have another title ID in another region or edition, and each needs its own update.	），因此未采用。同一游戏在其他地区或版本中可能有另一个标题 ID，每个都需要各自的更新。
+), so the game files are copied when the save is mounted. Pick a separate folder in Settings › Library › Saves folder, or in this game's Folders › Save folder.	），因此挂载存档时会复制游戏文件。请在设置 › 资料库 › 存档文件夹中选择单独的文件夹，或在此游戏的文件夹 › 存档文件夹中选择。
+), your answers and notes, and this phone as the site keeps it:\n	）、你的回答和备注，以及站点按现有方式保留的本机信息：\n
+). Copy or dump the game again, then import it again	）。请再次复制或转储游戏，然后重新导入。
+). It is replaced only when the new one is complete: if the import fails or is stopped, the game stays as it is.\n\nKept: your saves, mods and settings, and the built game until the new build replaces it.\n\n	）。仅当新文件完整时才会替换：如果导入失败或被停止，游戏将保持原样。\n\n保留：你的存档、模组和设置，以及已构建的游戏，直到新构建将其替换。\n\n
+). Pick a separate folder, or change Settings › Library › Saves folder first.	）。请选择单独的文件夹，或先更改设置 › 资料库 › 存档文件夹。
+). Try again later.	）。请稍后再试。
+, Fill draws the game for this screen.	，填充会为此屏幕绘制游戏。
+, Go on anyway	，仍然继续
+, and so do 	，同样受影响的还有 
+, as in Settings	，与设置中相同
+, companion 	，伴侣 
+, from a file	，来自文件
+, from its kit	，来自其套件
+, from the 	，来自 
+, from the next start	，从下次启动开始
+, like yours, and did not run.	，与你的一样，但未能运行。
+, not DLC for 	，不是 
+, not for 	，不适用于 
+, now.	，现在。
+, pressed with 	，按下方式： 
+, ready in 	，预计还需 
+, replacing it with the older 	，将用较旧的 
+, so it was not added.	的 DLC，因此未添加。
+, so the report about it was not sent.	，因此未发送相关报告。
+, the file is 	，文件版本为 
+, the signed kit is 	，签名套件为 
+, then 	，然后 
+, then the next at once	，随后立即执行下一步
+, then wait 	，然后等待 
+, tried	，已测试
+, waiting for a press	，等待按键
+, your file is 	，你的文件版本为 
+-- FPS	-- 帧
+. About 	。关于 
+. App 	。应用 
+. From 	。来自 
+. Get its signed kit in Settings › App › Build kits, then build it again.	。请在设置 › 应用 › 构建套件中获取其签名套件，然后重新构建。
+. Hidden	。已隐藏
+. Looked in 	。已查找 
+. Needs internet	。需要联网
+. Recommended for this device	。推荐用于此设备
+. Right stick inverted	。右摇杆已反转
+. Shown	。已显示
+. The game's own	。游戏原本的
+. The number of a file kit is up to the person who made it, so it says nothing about which one is newer.	。文件套件的版本号由制作者自行决定，因此无法据此判断哪个更新。
+. The one before is in the Save timeline.	。上一个存档位于存档时间线中。
+. Their saves stayed in 	。它们的存档仍保存在 
+. This phone plays each step as a short pulse	。这台手机会把每一步播放为一次短脉冲
+. This phone plays each step as its own tick, click, heavy click, thud or pop; Vibration strength does not change them	。这台手机会将每一步分别播放为轻敲、点击、重击、闷响或弹响；震动强度不会改变这些效果
+. Update the app, then try again.	。请更新应用后重试。
+. Your saves folder 	。你的存档文件夹 
+.pnk or older .zip	.pnk 或较旧的 .zip
+1 add-on	1 个追加内容
+1 controller layout for this game	此游戏有 1 个控制器布局
+1 hour ago	1 小时前
+1 kit could not be downloaded	1 个构建套件无法下载
+1 kit waits	1 个套件正在等待
+1 minute ago	1 分钟前
+1 ready	1 个可更新
+1 test	1 项测试
+1 update	1 个更新
+1% LOW	1% 低帧
+1000 ms is 1 second. If the game misses a press, make the hold or the wait longer.	1000 毫秒为 1 秒。如果游戏漏掉了按键，请延长按住或等待的时间。
+:  hold 	：按住 
+: a new reply	：有新回复
+: choose that driver for the game first.	：请先为游戏选择该驱动。
+: fixed in 	：已在以下版本修复： 
+: how it presses	：触发方式
+: nothing is copied.	：不会复制任何内容。
+: saved 	：保存于 
+: shape	：形状
+A build kit is what the app needs to know of a game to build it: its settings, its shader list and its fixes. New games and fixes come as new kits, without an app update. Every kit is signed, and the app checks it before it uses it. A kit from a file that nobody signed asks for your word each time.	构建套件是应用构建游戏时需要了解的信息：游戏的设置、着色器列表和修复内容。新游戏和新修复会以新套件的形式发布，无需更新应用。每个套件都经过签名，应用会在使用前检查。对于来自未经任何人签名的文件的套件，每次使用前都会征求你的确认。
+A connected controller before the device's own	优先使用已连接的手柄，而非设备自带手柄
+A daily check: a notice when a report gets a reply, a review or a fix	每日检查：当报告收到回复、审核意见或修复时通知你
+A game gets its kit when you build it	构建游戏时才会获取其套件
+A game is running. The companion can change once it is closed.	游戏正在运行。关闭游戏后才能更改伴侣。
+A lower frame rate limit makes it run evenly.	降低帧率上限可让运行更平稳。
+A lower frame rate limit or resolution cools it.	降低帧率上限或分辨率可降温。
+A lower frame rate limit or resolution helps.	降低帧率上限或分辨率会有所改善。
+A lower resolution helps most.	降低分辨率效果最明显。
+A number from 	数字范围为 
+A page made for this game on the second screen while it plays: a map, stats, items.	游戏运行时在第二屏幕上显示专为该游戏制作的页面：地图、统计信息、物品。
+A report waits	报告等待发送
+A report was not sent	报告未发送
+A report with the newest log, to peanuts-native.dev	将附有最新日志的报告发送至 peanuts-native.dev
+A short tick as you move through the menu.	浏览菜单时发出短促的轻响。
+Add a step	添加步骤
+Add support for this game from a .pnk kit file	从 .pnk 套件文件添加此游戏的支持
+Add support for this game from a .pnk kit file without updating or restarting the app.	无需更新或重启应用，即可从 .pnk 套件文件添加此游戏的支持。
+Add the game first	请先添加游戏
+Add to the mod	添加到模组
+Adds frames between the game's own. LSFG needs your Lossless.dll.	在游戏自身的帧之间插入帧。LSFG 需要你的 Lossless.dll。
+Adds heat, power and battery.	会增加发热、功耗和耗电。
+Adreno 6xx	Adreno 6xx
+Adreno 8xx	Adreno 8xx
+After a build, and updates once a day	构建后更新，此后每天更新一次
+After coming back to the game (from Home, or closing and opening the lid)	返回游戏后（从主屏幕返回，或合上并重新打开上盖）
+After playing for a while (minutes or hours)	游玩一段时间后（几分钟或几小时）
+All buttons at once.	同时调整所有按钮。
+All tests (	全部测试（
+All tests (1)	全部测试（1）
+All tests of 	全部测试： 
+Also on the bottom screen	也显示在下屏
+An add-on	1 个追加内容
+An import of 	有一个导入任务： 
+An older kit file	较旧的套件文件
+Android SDK	Android SDK
+Another version of this app made this build. Build the game again	这个构建由该应用的另一个版本生成。请重新构建游戏。
+Apply files to	将文件应用到
+Arm width	臂宽
+Arm's driver	Arm 驱动
+As fast as last time	和上次一样快
+As when a Switch leaves its dock. Some games change at their next scene.	与 Switch 离开底座时相同。部分游戏会在下一个场景发生变化。
+Asking peanuts-native.dev for a code…	正在向 peanuts-native.dev 请求代码…
+Asking peanuts-native.dev…	正在询问 peanuts-native.dev…
+Attach the log	附加日志
+Auto hides them while a controller is in use.	使用控制器时自动隐藏。
+BC textures: most games keep their pictures in BC1 to BC7 formats, which are read as they are; without them those pictures are missing or black	BC 纹理：大多数游戏以 BC1 至 BC7 格式保存贴图，这些贴图可直接读取；没有此功能时，贴图会缺失或变黑
+Based on nxnative by seedds. LSFG from Eden (GPL-3.0). ZeroFG by hy300leosquizz and the ZeroFG contributors (Apache-2.0).	基于 seedds 开发的 nxnative。LSFG 来自 Eden（GPL-3.0）。ZeroFG 由 hy300leosquizz 与 ZeroFG 贡献者共同开发（Apache-2.0）。
+Better: the signed kit 	更好的选择：已签名套件 
+Black or blank screen	黑屏或画面空白
+Bottom centre	底部居中
+Brings the picture to the size of your screen.	让画面适配屏幕大小。
+Build Kits	构建套件
+Build again to use it	重新构建后即可使用
+Build kit catalog synced	构建套件目录已同步
+Build kit from an older .zip	来自旧版 .zip 的构建套件
+Build kit sync failed	构建套件同步失败
+Build kits end in .pnk, older ones in .zip, and companions in .dsmod.zip.	构建套件使用 .pnk 扩展名，旧版使用 .zip，伴侣使用 .dsmod.zip。
+Build log	构建日志
+Build needed, the build kit changed	需要重新构建：构建套件已更改
+Build summary: 	构建摘要： 
+Build the game	构建游戏
+Built with an unsigned kit. Rebuild with its signed kit	使用未签名套件构建。请用已签名套件重新构建
+Bundled root_keys.toml is missing.	应用内置的 root_keys.toml 缺失。
+CPU clocks	CPU 频率
+Change and use it	转换并使用它
+Change the file	更换文件
+Change the old file	更换旧文件
+Change the old file?	更换旧文件？
+Changing the older kit	正在转换旧版套件
+Check now looks what is there	「立即检查」会查看现有内容
+Checked by the project, and it gets its updates by itself.	已由项目方检查，并会自动获取更新。
+Checked by the project, and unchanged since.	已由项目方检查，此后未改动。
+Checked by the project, with the fixes made since.	已由项目方检查，并包含此后完成的修复。
+Checking and putting it in place	正在检查并安装到位
+Checking every part	正在检查各个部分
+Checking every part of it	正在检查它的各个部分
+Checking it and putting it in place	正在检查它并安装到位
+Checking kit feed	正在检查套件源
+Checking the file	正在检查文件
+Checking the new .pnk	正在检查新 .pnk
+Checking the signature	正在校验签名
+Checking the signature and putting it in place	正在校验签名并安装到位
+Checks your reports once a day and shows a notice when one gets a reply, a review or a fix. Asks to show notifications when you turn it on.	每天检查一次你的报告，并在收到回复、审核或修复时显示通知。开启时会请求通知权限。
+Choose what the overlay shows.	选择覆盖层显示的内容。
+Clear shows more in motion and may flicker.	「清晰」会在运动中显示更多内容，但可能会闪烁。
+Companions are pages made for one game that show while you play, like its map, items or stats: on a second screen, beside the game or from the in-game menu. Install, update or remove them here, also from a .dsmod.zip file without the internet.	伴侣是为单个游戏制作的页面，会在游玩时显示地图、道具或统计等信息：可在第二块屏幕、游戏旁或游戏内菜单中查看。你可以在此安装、更新或移除它们，也可在无网络时通过 .dsmod.zip 文件安装。
+Contacting the signed .pnk kit feed.	正在连接已签名的 .pnk 套件源。
+Controls, gyro or touch	控制器、陀螺仪或触摸
+Converted cheats	转换后的金手指
+Could not change 	无法更改 
+Could not reach peanuts-kits.	无法连接 peanuts-kits。
+Crisp click	清脆咔哒
+Delete download	删除下载内容
+Did it work before?	之前是否正常工作过？
+Does not run	无法运行
+Don't show for this game version again	此游戏版本不再提示
+Double click	双击
+Down to 	降至 
+Download again	重新下载
+Download companions	下载伴侣
+Download failed.	下载失败。
+Download is off, so nothing is downloaded.	下载已关闭，因此不会下载任何内容。
+Download kits	下载套件
+Download now	立即下载
+Downloaded, not in use yet	已下载，尚未使用
+Downloading the signed kit	正在下载已签名套件
+Downloading, 	正在下载， 
+Drag the game to move it, for all games on this screen	拖动游戏来移动它，适用于此屏幕上的所有游戏
+Draws frames between the game's own, for smoother motion with a little more input delay. ZeroFG is built in. LSFG uses your own Lossless.dll.	在游戏自身帧之间插入画面，让运动更流畅，但会略微增加输入延迟。ZeroFG 已内置。LSFG 使用你自己的 Lossless.dll。
+Draws frames between the game's own, for smoother motion with a little more input delay. ZeroFG is built in. LSFG uses your own Lossless.dll. Default follows Settings.	在游戏自身帧之间插入画面，让运动更流畅，但会略微增加输入延迟。ZeroFG 已内置。LSFG 使用你自己的 Lossless.dll。默认跟随设置。
+Enable auto sync	启用自动同步
+Ended by signal 	被信号终止，信号编号 
+Every .pnk build kit is verified against bundled root keys and signed delegation and revocation lists before installation. Outdated or revoked signatures are refused.	每个 .pnk 构建套件在安装前都会对照内置的根密钥以及已签名的委托与撤销列表进行校验。过期或已撤销的签名将被拒绝。
+Every control on this screen goes back to its default place and size.	此屏幕上的所有控件都会恢复默认位置和大小。
+Every edge as crisp as it gets.	让每条边缘都达到最清晰的程度。
+Every game without a mapping of its own	所有没有独立按键映射的游戏
+Every kit here works with this app	这里的每个套件都适用于此应用
+Every kit is signed, and the app checks it before it uses it.	每个套件都有签名，应用会先检查再使用。
+Every part matches the checksum of the catalog.	每个部分都与目录中的校验和相符。
+Every time	每次都会
+Everything is up to date	全部已是最新
+Everything, with GPU, CPU and memory.	全部信息，包括 GPU、CPU 和内存。
+Failed because a game file cannot be read	因无法读取游戏文件而失败
+Failed to apply remote trust update: 	无法应用远程信任更新： 
+Failed to download kit.	无法下载套件。
+Feed JSON exceeds 16 MiB limit.	套件源 JSON 超过 16 MiB 上限。
+Feed manifest exceeds 16 MiB limit.	套件源清单超过 16 MiB 上限。
+Feed manifest is empty.	套件源清单为空。
+Feed serial must be a positive integer.	套件源序列号必须为正整数。
+Feed serial rollback refused (	套件源序列号回退被拒绝（
+Feed signature verification failed.	套件源签名校验失败。
+Feed timestamp is not valid RFC 3339 timestamp.	套件源时间戳不是有效的 RFC 3339 时间戳。
+Feed timestamp rollback refused (	套件源时间戳回退被拒绝（
+Feed verification failed.	套件源校验失败。
+Fit keeps the game's shape, Stretch fills the screen	「适应」保持游戏原有形状，「拉伸」填满屏幕
+Five steps, about a minute. Everything can be changed later in Settings.	五个步骤，约需一分钟。之后可在设置中随时更改。
+Fixed, 2x	固定，2x
+Flicker, glow, particles or effects look wrong	闪烁、辉光、粒子或特效显示异常
+For all games. A game can have its own choice in the in-game menu	适用于所有游戏。游戏可在游戏内菜单中单独选择
+For each frame the game draws.	针对游戏绘制的每一帧。
+For testers: the window and the 3D scene set apart	供测试者使用：将窗口与 3D 场景分开设置
+For this game, at once and at its next starts. Off keeps it black, which saves battery.	对此游戏立即生效，并在之后每次启动时继续生效。关闭后保持黑屏，可节省电量。
+For your games	适用于你的游戏
+Frame generation without Lossless.dll	无需 Lossless.dll 的帧生成
+Frame rate limit: 	帧率上限： 
+Frame time	帧时间
+Frame time graph	帧时间图表
+Frames shown	显示的帧数
+Free space	可用空间
+From a file, not checked	来自文件，未经检查
+From a file, not checked.	来自文件，未经检查。
+From a file, not signed	来自文件，未签名
+From a file, not signed.	来自文件，未签名。
+From a file, not signed. It stays on this device.	来自文件，未签名。它会保留在此设备上。
+From a file. The catalog has it now	来自文件。目录现已收录
+From a file. The signed kit is here now	来自文件。已签名套件现已可用
+From a file. You keep it	来自文件。由你自行保留
+From the next start	从下次启动起
+Full speed below 60 fps	低于 60 fps 时全速运行
+GPU load and clock	GPU 负载与频率
+Game stopped: 	游戏已停止： 
+Games you do not have yet	你尚未拥有的游戏
+Get it anyway	仍然获取
+Get it now, use it after the app update	现在获取，待应用更新后使用
+Get kit	获取套件
+Getting the kit	正在获取套件
+Getting the signed kit	正在获取已签名套件
+Go back to a save	回到某个存档
+Go back to my file	回到我的文件
+Go back to this save	回到此存档
+Heat dot	温度圆点
+Heavy thud	沉重闷响
+Held at 	固定在 
+Helps others with your GPU	用你的 GPU 帮助其他人
+Hide while the bottom screen shows stats	下屏显示统计信息时隐藏
+Hold the button for	按住按钮的时长
+How often	发生频率
+How small the game may draw for a moment when a scene gets heavy.	场景繁重时，允许游戏暂时将画面缩小到什么程度。
+How strongly the buttons cover the game.	按钮遮盖游戏画面的程度。
+How strongly the game answers when you tilt.	倾斜设备时，游戏的响应强度。
+How the overlay looks and where it sits.	覆盖层的外观和显示位置。
+How wide the menu is and how high its rows are.	菜单的宽度和各行的高度。
+I can play it	可以正常游玩
+I can play it, but something is wrong	能玩，但有些问题
+I don't know	我不知道
+I trust this file	我信任此文件
+If you keep your file	如果你保留自己的文件
+If you switch	如果切换
+Imagination's driver	Imagination 驱动
+Import .pnk kit	导入 .pnk 套件
+Import a .pnk kit	导入一个 .pnk 套件
+Import a file	导入文件
+Import a file puts it here	导入文件后会显示在这里
+In the game's menus	在游戏菜单中
+Install the companion too	同时安装伴侣
+Install when it closes	关闭后安装
+Invalid feed URL: 	无效的套件源 URL： 
+Invert left / right	左右反转
+Invert right stick left / right	右摇杆左右反转
+Invert right stick up / down	右摇杆上下反转
+Invert up / down	上下反转
+It belongs to a mod, not to the game. The app puts it with the mod.	它属于某个模组，而非游戏。应用会将它随模组一起放置。
+It can be downloaded again at any time.	它可以随时重新下载。
+It can change the settings and shader lists of this game. It cannot change the game's code, the app refuses that without a signature.	它可以更改此游戏的设置和着色器列表，但不能更改游戏代码，没有签名时应用会拒绝。
+It cannot be read to its end. Copy or download it again.	无法读到文件末尾。请重新复制或下载。
+It changes the code of the game. Only a signed kit may do that.	它会更改游戏代码。只有已签名套件才能这样做。
+It changes the code of the game. Only signed kits may do that.	它会更改游戏代码。只有已签名套件才能这样做。
+It did not work	未成功
+It does not start, or it closes	无法启动，或者会关闭
+It goes on when you leave this page or close the app. The tile on top shows how far it is.	离开此页面或关闭应用后，它会继续进行。顶部的卡片会显示进度。
+It holds code. A kit may only bring tables and settings.	它包含代码。套件只能提供数据表和设置。
+It is	它
+It is about your last run. If you changed the driver since then, correct it. The form asks for the log too: Share log… saves it.	它与你上一次运行有关。如果你之后更改过驱动，请更正相关信息。表单还会要求提供日志：点按「分享日志…」即可保存。
+It is deleted from this device. The game and its saves stay.	它会从此设备删除。游戏及其存档会保留。
+It is different from your file, so build the game again to use it. Your saves stay.	它与你的文件不同，因此请重新构建游戏后再使用。你的存档会保留。
+It is for 	它属于 
+It is gone from the app. Your own copy of the file is not touched.	它已从应用中移除。你自己的文件副本不会被改动。
+It is not signed then	那么它未经签名
+It never worked, or this is the first try	从未成功过，或者这是首次尝试
+It runs slowly, stutters or the frame rate drops	运行缓慢、卡顿或帧率下降
+It stays on this device.	它会保留在此设备上。
+It uses something this app does not have yet.	它使用了此应用尚不支持的功能。
+It was built with an unsigned build kit, which the app no longer uses. Rebuild it with its signed kit. Nothing was deleted.	它是用未签名构建套件构建的，这类套件应用已不再使用。请用其已签名套件重新构建。没有删除任何内容。
+It was tried on 	它曾在 
+It worked before I changed a setting, the driver or a mod	在更改设置、驱动或模组之前能正常工作
+It worked before a game update	在游戏更新之前能正常工作
+It worked in an older app version (say which in the notes)	在较早的应用版本中能正常工作（请在备注中说明版本）
+It works with app 	它需要应用 
+Its signature is right.	它的签名正确。
+Keep for good	永久保留
+Keep it for later	稍后保留
+Keep my file	保留我的文件
+Keep the app open until then.	在此之前请保持应用开启。
+Keep your games up to date?	要让游戏保持最新吗？
+Keeps a copy each time the game saves, with its picture.	每次游戏存档时都会保留一份副本，并附带画面。
+Kept for good	已永久保留
+Kept for later, it waits on this device and is used after the app update.	已留待稍后，它会保存在此设备上，并在应用更新后使用。
+Kept when the game saved	游戏存档时保留
+Kit and companion	套件与伴侣
+Kit available	套件可用
+Kit available for 	有可用套件： 
+Kit download failed	套件下载失败
+Kit feed check	套件源检查
+Kit feed updated (serial 	套件源已更新（序列号 
+Kits for the next app too	也获取下一版应用的套件
+Kits wait	套件会等待
+LSFG (needs your Lossless.dll)	LSFG（需要你的 Lossless.dll）
+LSFG is ported from Eden (GPL-3.0-or-later) and uses your own Lossless.dll, which is never part of the app. ZeroFG by hy300leosquizz and the ZeroFG contributors (Apache-2.0).	LSFG 移植自 Eden（GPL-3.0-or-later），并使用你自己的 Lossless.dll，该文件永远不会包含在应用中。ZeroFG 由 hy300leosquizz 和 ZeroFG 贡献者开发（Apache-2.0）。
+Last time	上次
+Let the game decide	让游戏决定
+Light tick	轻点振动
+Link again to send reports	再次关联即可发送报告
+Link this user to peanuts-native.dev first: Settings, App, Account.	请先将此用户关联到 peanuts-native.dev：设置 › 应用 › 账户。
+Link this user to peanuts-native.dev to send reports. It takes one sign-in.	将此用户关联到 peanuts-native.dev 即可发送报告，只需登录一次。
+Link to peanuts-native.dev	关联到 peanuts-native.dev
+Linked as 	已关联为 
+Linking failed on this phone (	此手机上的关联失败 (
+Linking is not available right now. Try again later.	关联功能目前不可用，请稍后重试。
+Linking is not available yet.	关联功能尚不可用。
+Links this user to an account on peanuts-native.dev: you approve a code there, and the app can then send your reports and logs. Unlink removes the link from this phone and the site.	将此用户关联到 peanuts-native.dev 上的账户：你在该网站批准一个代码后，应用即可发送你的报告和日志。解除关联会从本手机和网站上移除这一关联。
+Local or unsigned	本地或未签名
+Local or unsigned kit requires explicit user confirmation before installation.	本地或未签名的套件需要用户在安装前明确确认。
+Log over the game	游戏上方的日志
+Look for new kits	查找新套件
+Looking at GitHub	正在查看 GitHub
+Looking for a signed kit of this game	正在寻找此游戏的已签名套件
+Looking for a signed one of this game	正在为此游戏寻找已签名套件
+Looking what is new	正在查看新内容
+Lower is faster and softer. The 3D picture changes at the next start.	数值越低，速度越快、画面越柔和。3D 画面会在下次启动时改变。
+Lower is faster.	数值越低，速度越快。
+Lower saves battery and heat.	数值越低，越省电、发热越少。
+Macro: tap a step to change it	宏：点按步骤即可修改
+Makes the picture look like an old screen.	让画面看起来像老式屏幕。
+Making its settings ready	正在准备其设置
+Memory in use	已用内存
+Memory of the game	游戏内存
+Menu by davdxpx	菜单由 davdxpx 制作
+Menu opens as	菜单打开方式
+Migration cancelled.	迁移已取消。
+Motion detail	运动细节
+Move the picture and the companion where you want them.	将画面和伴侣移到你想要的位置。
+Move the point to set your own limit.	移动圆点以设置你自己的上限。
+Move, resize and hide each button over the game.	在游戏画面上移动、调整大小并隐藏各个按钮。
+Moves the limit a step every 30 seconds so the battery lasts that long. For this session.	每 30 秒将上限调整一档，使电量足够支撑到设定的时长。仅对本次会话生效。
+My games	我的游戏
+Native kit operation failed	原生套件操作失败
+Native trust verifier is unavailable: 	原生信任验证器不可用： 
+Needs a newer app	需要更新版应用
+Needs app 	需要应用 
+Needs internet	需要联网
+Needs newer app	需要更新版应用
+Never drops to 30 by itself. May slow down in heavy scenes.	不会自行降至 30 fps。在复杂场景中可能会变慢。
+New games and fixes come as small build kits, without an app update. The app asks before it changes a game.	新游戏和修复以小型的构建套件形式提供，无需更新应用。应用在更改游戏前会先询问。
+New games and fixes come as small build kits, without an app update: once a day on Wi-Fi, from peanuts-kits on GitHub. Every kit is signed, and the app asks before it changes a game.	新游戏和修复以小型的构建套件形式提供，无需更新应用：每天一次，通过 Wi-Fi 从 GitHub 上的 peanuts-kits 获取。每个套件都经过签名，应用在更改游戏前会先询问。
+New kit for 	新套件，适用于 
+New kits	新套件
+New kits and updates, once a day	每天一次获取新套件和更新
+New version	新版本
+Newer app required	需要更新版应用
+Next in line	排在下一个
+No DLC	无 DLC
+No app on this device opens web pages.	此设备上没有能打开网页的应用。
+No browser could open it: go to 	没有浏览器能打开它：请前往 
+No browser here. The report is copied.	此处没有浏览器。报告已复制。
+No build kit for this game yet	此游戏尚无构建套件
+No build kit for this game yet.	此游戏尚无构建套件。
+No checksum, not installable	没有校验和，无法安装
+No companion for this game yet	此游戏尚无伴侣
+No companion for this game yet.	此游戏尚无伴侣。
+No game with that name	没有该名称的游戏
+No games yet	尚无游戏
+No internet. This is what is on this device.	没有网络连接。以下是此设备上现有的内容。
+No kit update found.	未找到套件更新。
+No legacy kit data found.	未找到旧版套件数据。
+No numbers over the game.	游戏上方不显示数值。
+No reports here yet.	这里还没有报告。
+No room for this: a screen takes at most 24 buttons, sticks and D-pads, and each button that a turbo or macro presses counts too	空间不足：一块屏幕最多可放置 24 个按钮、摇杆和十字键，连发或宏所按的每个按钮也计入其中
+Nobody has told us of a run on Android yet.	还没有人告诉我们它在 Android 上的运行情况。
+Nobody wrote down on which GPU.	没有人记录使用的是哪款 GPU。
+Not a save folder	不是存档文件夹
+Not checked yet	尚未检查
+Not downloaded. 	未下载。 
+Not enough space for 	空间不足，无法容纳 
+Not learning	未启用学习
+Not linked	未关联
+Not linked. Link this user to send reports to peanuts-native.dev	未关联。请关联此用户，以便向 peanuts-native.dev 发送报告
+Not on this device yet	尚不在此设备上
+Not removed	未移除
+Not reviewed	未审核
+Not saved	未保存
+Not shared	未分享
+Not tried yet: 	尚未尝试： 
+Notes: what you did, what you saw	备注：你做了什么、看到了什么
+Nothing from a file	没有来自文件的套件
+Nothing holds it back.	没有任何因素拖慢它。
+Nothing is downloaded. You can turn it on later in Settings, under App.	不会下载任何内容。你稍后可以在设置 › 应用中开启。
+Nothing is looked for or downloaded by itself	不会自动查找或下载任何内容
+Nothing on this device was changed.	此设备上的内容未发生任何更改。
+Nothing pressed, so nothing changed	未按下任何按键，因此没有任何更改
+Nothing to do	无需处理
+Nothing to do yet.	暂时无需处理。
+Nothing to show yet	暂无可显示的内容
+Nothing waits	没有需要等待的套件
+Now: off.	现在：已关闭。
+Objects, characters, water or sky are black, missing or invisible	物体、角色、水面或天空发黑、缺失或不可见
+Off, on a handheld with its own controls On	关闭；自带控制器的掌机上为开启
+Off, they load on Wi-Fi only	关闭；它们仅在 Wi-Fi 下加载
+Off. When it is on, the newest 10 stay, and those you keep for good.	已关闭。开启后，最新的 10 份备份会保留，你选择永久保留的也会一直保留。
+Often new shaders. They get fewer the longer you play.	通常是新的着色器。玩得越久，出现得越少。
+Older .zip	旧版 .zip
+On peanuts-kits you can ask for a signed kit. Nothing on this device was changed.	你可以在 peanuts-kits 请求已签名的套件。此设备上的内容没有任何更改。
+On peanuts-native.dev, sign in and enter this code. Open in browser fills it in for you; on another phone or a PC, go to 	在 peanuts-native.dev 上登录并输入此代码。「在浏览器中打开」会为你自动填写；在另一部手机或电脑上，请前往 
+On the second screen while you play, from Settings, App.	游玩时在第二屏幕上显示，可在设置 › 应用中开启。
+On the second screen, a TV or beside the game	在第二屏幕、电视或游戏旁
+Once a day on Wi-Fi, from peanuts-kits on GitHub	每天一次，通过 Wi-Fi 从 GitHub 上的 peanuts-kits 获取
+Once so far	目前只出现过一次
+One moment, the game has to draw first.	请稍等，游戏必须先绘制画面。
+Only gentle fades. The same setting as in the app.	仅使用柔和的淡入淡出。与应用中的设置相同。
+Only my games	仅我的游戏
+Only the menus or the opening	只能进入菜单或开场
+Only this file. The app asks for each one	仅此文件。每份文件都会单独询问
+Only when I ask	仅在我要求时
+Open in browser	在浏览器中打开
+Open peanuts-kits	打开 peanuts-kits
+Open the form	打开表单
+Opens Performance, where the limit and the resolution are.	打开性能页面，帧率上限和分辨率都在那里。
+Opens as	打开方式
+Other (say when in the notes)	其他（请在备注中说明何时）
+Overlaps with saves folder	与存档文件夹重叠
+Overlay lines	覆盖层显示项
+PEAK HEAT	峰值发热
+Pages for your games beside them, or in the in-game menu	为你的游戏提供页面，显示在游戏旁或游戏内菜单中
+Pages for your games on the second screen	在第二屏幕上显示你的游戏页面
+Peak heat	峰值发热
+Peanuts Native is a fork of Banana Native by moceure (GPL-3.0), which is based on nxnative by seedds. Companions run on the Eden Duo runtime. LSFG from Eden (GPL-3.0). ZeroFG by hy300leosquizz and the ZeroFG contributors (Apache-2.0).	Peanuts Native 是 moceure 的 Banana Native（GPL-3.0）的分支，后者基于 seedds 的 nxnative。伴侣运行于 Eden Duo 运行时。LSFG 来自 Eden（GPL-3.0）。ZeroFG 由 hy300leosquizz 和 ZeroFG 贡献者开发（Apache-2.0）。
+Peanuts Native uses .pnk kits now, and there is a signed one for this game.	Peanuts Native 现已使用 .pnk 套件，而且此游戏已有已签名的套件。
+Peanuts session 	Peanuts 会话 
+Performance overlay	性能覆盖层
+Phone's language	手机的语言
+Pick a .pnk kit archive. Raw profile.bin files are compiled automatically inside the app.	选择 .pnk 套件压缩包。原始 profile.bin 文件会在应用内自动编译。
+Pick another file	选择其他文件
+Pick each line yourself.	自行选择每一行。
+Picture quality	画质
+Playable and Won't start reports need a log, and this game has none yet.	“可玩”和“无法启动”的报告需要日志，而此游戏目前还没有日志。
+Power, beside the battery	电源（显示在电池旁）
+Press the button for 	请按下按键以设置 
+Pressed while you hold it (default)	按住时保持按下（默认）
+Pull down or tap Refresh to ask again.	下拉或点按刷新以再次查询。
+Putting it beside the game	正在将其放到游戏旁
+Putting it in place	正在应用更改
+Putting the kit in place	正在安装套件
+Qualcomm's driver	Qualcomm 的驱动
+Quick fall	快速下降
+Quick rise	快速上升
+Reading its settings and shader lists	正在读取其设置和着色器列表
+Reading the DLC you picked	正在读取你选择的 DLC
+Reading the file	正在读取文件
+Reads and checks .pnk build kits	读取并检查 .pnk 构建套件
+Reduced motion	减弱动态效果
+Remembers the effects a game uses while you play and makes them ready before its next start. From the second start on, objects no longer show up late because of them. A game can have its own choice: the Peanuts tab of the in-game menu.	会记住游戏在游玩时使用的效果，并在下次启动前将它们准备好。从第二次启动开始，物体就不会再因为这些效果而延迟出现。每个游戏都可以单独选择：游戏内菜单的 Peanuts 标签页。
+Remote delegations.toml exceeds 4 MiB limit.	远程 delegations.toml 超过 4 MiB 上限。
+Remote feed downloads are turned off.	远程订阅源下载已关闭。
+Remote revocations.toml exceeds 4 MiB limit.	远程 revocations.toml 超过 4 MiB 上限。
+Remote trust serial rollback refused.	远程信任序列回滚被拒绝。
+Remote trust update was refused.	远程信任更新被拒绝。
+Remove step 	移除步骤 
+Remove this kit?	要移除此套件吗？
+Report updates from peanuts-native.dev	来自 peanuts-native.dev 的报告更新
+Reports to peanuts-native.dev	发送至 peanuts-native.dev 的报告
+Requires a newer app version.	需要更新版应用。
+Requires app version 	需要应用版本 
+Restart the game to apply this.	请重启游戏以应用此更改。
+Right now	当前状态
+Runs best with 	最佳运行搭配： 
+Runs well	运行良好
+Runs well, getting warm	运行良好，稍微发热
+SHA-256 mismatch	SHA-256 不匹配
+Samsung's driver	Samsung 的驱动
+Save folder overlaps game	存档文件夹与游戏重叠
+Save folder overlaps game files	存档文件夹与游戏文件重叠
+Save picture	保存图片
+Save timeline	存档时间线
+Saves (not saved, lost, or will not load)	存档（未保存、丢失或无法加载）
+Search for a game	搜索游戏
+Send a report	发送报告
+Send report to peanuts-native.dev	向 peanuts-native.dev 发送报告
+Sends a report with the newest log of a game run to peanuts-native.dev, after you say how the game runs. A user not linked yet links first, with one sign-in.	在你说明游戏运行情况后，会将最新一份游戏运行日志连同报告发送到 peanuts-native.dev。尚未关联的用户会先关联，只需登录一次。
+Sent: the game (	已发送：游戏 (
+Session card	会话卡片
+Sets the frame rate limit, as Performance does, and keeps it for this game.	与性能页面一样设置帧率上限，并为此游戏保留该设置。
+Share log sends the log of that run, which says more.	分享日志会发送那次运行的日志，其中有更多信息。
+Share or send	分享或发送
+Share or send gives the log of that run, which says more, to peanuts-native.dev or another app.	分享或发送会把那次运行的日志发送到 peanuts-native.dev 或其他应用，日志里有更多信息。
+Share text	分享文本
+Share the session card	分享会话卡片
+Sharpens the picture after upscaling.	超分后锐化画面。
+Short stutters	短暂卡顿
+Show my device	显示我的设备
+Show the companion	显示伴侣
+Signed build kits	已签名的构建套件
+Signed by peanuts-kits	由 peanuts-kits 签名
+Signed kit	已签名套件
+Signed kit 	已签名套件 
+Skip this version	跳过此版本
+Slow rise	缓慢增强
+Slower than the limit	低于上限
+Smaller leaves room for the on-screen controls.	尺寸更小可为屏幕上的控件留出空间。
+Soft sounds on each step and choice.	每一步和每次选择都有轻柔的音效。
+Soft tick	轻柔敲击
+Something else (say what in the notes)	其他（请在备注中说明）
+Sound (crackling, missing, out of sync)	声音（有杂音、缺失或不同步）
+Start paused	启动时暂停
+Stays pressed until you tap it again	保持按下，直到再次点按
+Step 5	第 5 步
+Stick press	摇杆按下
+Still broken	仍然有问题
+Stopped responding	已停止响应
+Stopped responding while 	在以下过程中停止响应： 
+Stopped: a game file cannot be read	游戏文件无法读取，已停止
+Switch to the signed 	切换到已签名版本 
+Switching to the signed kit	正在切换到已签名套件
+Sync build kits	同步构建套件
+Take a picture	截图
+Tap to start, tap again to stop (no need to hold)	点按开始，再次点按停止（无需按住）
+Tap to stop	点按停止
+Test report	测试报告
+Test report: 	测试报告： 
+Tests by game version	按游戏版本列出的测试
+Text, menus or videos look wrong	文字、菜单或视频显示异常
+Thanks. Your answer goes to peanuts-native.dev. A new report with this game's newest log helps the most.	谢谢。你的回答会发送至 peanuts-native.dev。附带本游戏最新日志的新报告最有帮助。
+Thanks. peanuts-native.dev gets your answer when the phone is online.	谢谢。手机联网后，peanuts-native.dev 就会收到你的回答。
+That game is not in your library yet. The companion shows once you add and build it.	该游戏尚不在你的游戏库中。添加并构建后，伴侣就会出现。
+The GPU is at its limit	GPU 已达极限
+The answer could not be kept. Try again.	无法保存你的回答。请重试。
+The app asks again only when there is a newer signed kit.	只有出现更新的已签名套件时，应用才会再次询问。
+The app could not read the selected file.	应用无法读取所选文件。
+The app ended 	应用已退出 
+The app keeps looking for a signed kit and tells you when there is one. It never replaces your file without asking.	应用会继续查找已签名套件，找到后会通知你。它绝不会未经询问就替换你的文件。
+The app looks again tomorrow	应用明天会再次检查
+The app makes a .pnk from it on this device. Your .zip stays where it is.	应用会在此设备上将其转换为 .pnk。你的 .zip 会留在原处。
+The app may not change the game's folder. Allow file access on Home, then try again	应用无法更改游戏文件夹。请在主页允许文件访问，然后重试
+The app shows what is new and waits for you	应用会显示新增内容并等待你确认
+The build kit changed	构建套件已更改
+The build kit changed: build the game again.	构建套件已更改：请重新构建游戏。
+The catalog can install it again at any time.	目录可随时再次安装它。
+The catalog does not have this file. A companion runs as a part of the app, so install it only if you trust the person it is from.	目录中没有此文件。伴侣会作为应用的一部分运行，因此仅当信任提供该文件的人时才安装。
+The catalog has this companion now	目录现在已有此伴侣
+The code ran out. Tap Link to get a new one.	验证码已失效。点按“关联”获取新代码。
+The companion gets the same filter.	伴侣也会应用相同的滤镜。
+The companion is installed	伴侣已安装
+The companion on the second screen	第二屏幕上的伴侣
+The companion waits for its game	伴侣正在等待其游戏
+The companion you have now stays until this one is complete.	现有伴侣会保留，直到新伴侣处理完成。
+The connection to GitHub broke off. Nothing half finished stays on this device. 	与 GitHub 的连接中断了。未完成的内容不会留在此设备上。 
+The controller that plays as player 1.	作为玩家 1 游玩的控制器。
+The device gets hot, or the app says it is too hot	设备发热，或应用提示过热
+The feed could not be verified.	无法验证更新源。
+The file is the same as the kit in use. Nothing was changed.	此文件与正在使用的套件相同。未做任何更改。
+The file is the same as the one in the catalog.	此文件与目录中的文件相同。
+The file was not used	未使用此文件
+The frame rate and its graph.	帧率及其图表。
+The frame rate to reach. Fixed adds the same number of frames each time.	要达到的帧率。固定模式每次添加相同数量的帧。
+The game (	游戏（
+The game alone, without the menu. It goes to Pictures, Peanuts.	仅游戏画面，不含菜单。会保存到 Pictures 中的 Peanuts 文件夹。
+The game closes and starts again from this save. Your save of now stays in the timeline.	游戏会关闭，并从该存档重新开始。当前存档会保留在时间线中。
+The game closes or crashes	游戏关闭或崩溃
+The game could not be started again. Your save is as it was.	无法再次启动游戏。你的存档保持原样。
+The game fills this screen: no room to move it	游戏填满此屏幕：没有移动它的空间
+The game freezes (the picture stops; say whether sound goes on)	游戏卡死（画面停止；请说明声音是否继续）
+The game is built again with it, which keeps what did not change. You can go back at any time.	游戏会用它重新构建，未更改的部分会保留。你可以随时返回。
+The game is saving right now. Try again in a moment.	游戏正在保存。请稍后重试。
+The game keeps its normal speed at 30 or 40 fps.	游戏在 30 或 40 fps 时仍保持正常速度。
+The game may not build, not start or look wrong. You can remove the kit again at any time.	游戏可能无法构建、无法启动或显示异常。你可以随时再次移除套件。
+The game runs too fast or too slow (its speed, not the frame rate)	游戏运行过快或过慢（指游戏速度，而非帧率）
+The game starts on Android. Nobody has played further than that yet.	游戏可在 Android 上启动。还没有人玩到更后面的进度。
+The game waits when you come back from another app.	从其他应用返回时，游戏会暂停等待。
+The game was built from this kit and played on Android.	游戏已使用此套件构建，并已在 Android 上游玩。
+The game was played on Android, but only for a short time or before it had this kit.	游戏曾在 Android 上游玩，但只玩了一小段时间，或是在使用此套件之前游玩的。
+The game was tried on Android and does not run yet.	游戏已在 Android 上试过，但尚无法运行。
+The game will not build	游戏无法构建
+The game you built keeps working. 	你构建的游戏仍可正常运行。 
+The game's own saves. The game starts again from the one you pick.	游戏自身的存档。游戏会从你选择的存档重新开始。
+The game's vibration on the controller or the phone.	游戏在控制器或手机上的震动。
+The generator is kept for this game. The other choices count for every game.	生成器会按游戏单独保留。其他选项对所有游戏生效。
+The installed build kit for 	已安装的构建套件，用于 
+The kit could not be removed.	套件无法移除。
+The kit is ready	套件已就绪
+The kit waits for its game	套件正在等待其游戏
+The kit was not downloaded	套件未下载
+The kit you have now stays in use until this one is complete.	当前套件会继续使用，直到此套件处理完成。
+The kits need 	套件需要 
+The last save was not kept: 	上一次存档未保留： 
+The log	日志
+The log could not be read.	无法读取日志。
+The log of the report about 	以下游戏的报告日志： 
+The middle presses too (no dead spot: each direction reaches the centre)	中间也能按下（无死区：每个方向都能到达中心）
+The mod kit is added	已添加模组套件
+The mod replaces the game's code with a version the app has not tested, so the game may not run correctly with it. It was not built.\nTechnical: the mod's main is build 	该模组会用应用尚未测试的版本替换游戏代码，因此游戏使用后可能无法正常运行。未进行构建。\n技术信息：模组的主文件为构建版本 
+The newest lines of the game's log, for a bug report.	游戏日志的最新几行，用于错误报告。
+The next build of 	下一次构建的 
+The next build uses it.	下一次构建会使用它。
+The next build uses what the app brings itself.	下一次构建会使用应用自带的内容。
+The one you have stays on this device, and you can go back to it under its versions.	现有版本会保留在此设备上，你可以在版本列表中返回它。
+The page made for this game that shows while it runs: install it, update it or go back to an earlier one.	为此游戏制作的页面，会在游戏运行时显示：可以安装、更新，或返回之前的版本。
+The phone's key tap (default)	手机的按键触感（默认）
+The picked file	所选文件
+The point moves to the rate the game picks itself.	圆点会移到游戏自行选择的帧率。
+The processor is at its limit	处理器已达极限
+The report about 	以下游戏的报告： 
+The report could not be saved on the phone. Check the free space and try again.	无法在手机上保存报告。请检查可用空间并重试。
+The report goes as soon as the phone is online. An older report that was still waiting was dropped (three wait at most).	手机一联网就会发送报告。仍在等待的一份旧报告已被丢弃（最多同时等待三份）。
+The report goes to peanuts-native.dev as soon as the phone is online.	手机一联网，报告就会发送至 peanuts-native.dev。
+The session card: 	会话卡片： 
+The signed kit is here	已签名套件已可用
+The signed kit is here now	已签名套件现已可用
+The signed kit is the safer choice. You can change to it at any time.	已签名套件是更安全的选择。你可以随时切换过去。
+The signed kit is the same as your file, so there is nothing to build again.	已签名套件与你的文件相同，因此无需重新构建。
+The site said no (	网站拒绝了请求（
+The size of the text in the menu.	菜单中文字的大小。
+The size the game draws at, from its next start.	游戏渲染画面的尺寸，从下次启动起生效。
+The size the game draws at.	游戏渲染画面的尺寸。
+The target frame rate, the frames added for each game frame and, for LSFG, the motion estimation size. Pick Lossless.dll is here too.	目标帧率、每帧游戏画面添加的帧数，以及 LSFG 的运动估计尺寸。也可在这里选择 Lossless.dll。
+The update picked for 	为以下游戏选定的更新： 
+The value after 	等号后应填写的值，即 
+There is a signed kit	有已签名套件可用
+There is no Wi-Fi, and Use mobile data is off. 	没有 Wi-Fi，且“使用移动数据”已关闭。 
+There is no internet, so the app cannot see whether a signed kit is there. Use the file only if you trust the person it is from.	没有互联网连接，因此应用无法查看是否有已签名套件。只有信任此文件的提供者时才使用此文件。
+There is no internet, so the app cannot see whether a signed kit is there. You can try again or change this file now.	没有互联网连接，因此应用无法查看是否有已签名套件。你可以立即重试或更换此文件。
+There is no log of a game run yet. Play the game, then send the report.	尚无游戏运行日志。请先游玩游戏，再发送报告。
+There is no signed kit for this game yet, so nobody from the project has checked this file. Use it only if you trust the person it is from.	此游戏尚无已签名套件，因此项目成员尚未检查此文件。只有信任此文件的提供者时才使用此文件。
+There is no signed kit for this game yet. The app can change this file into a .pnk on this device.	此游戏尚无已签名套件。应用可在此设备上将这个文件转换为 .pnk。
+These game files already have an unfinished build of another version. Let that build finish, or delete its working files, then tap Retry.\n	这些游戏文件已有一个未完成的另一版本构建。请等该构建完成，或删除其工作文件，然后点按重试。\n
+They are	它们
+They wait here and are used after its update	它们会在此等待，并在其更新后被使用。
+This app build cannot read .pnk kits.	此应用版本无法读取 .pnk 套件。
+This backup is empty: there was no save when it was made. Nothing was changed.	此备份为空：创建时没有存档。未做任何更改。
+This companion cannot be used	无法使用此伴侣
+This companion is not checked	此伴侣未经检查
+This companion is older	此伴侣版本较旧
+This companion needs a newer app	此伴侣需要更新版本的应用
+This copy of the app cannot link. Only the official release of Peanuts Native can.	此应用副本无法关联。只有 Peanuts Native 的正式版才能关联。
+This file cannot be used	无法使用此文件
+This file could not be read or opened.	无法读取或打开此文件。
+This file is damaged	此文件已损坏
+This file is not a build kit this app can read.	此文件不是此应用可读取的构建套件。
+This file is too large for a build kit.	此文件过大，无法作为构建套件使用。
+This folder holds game files. Pick a separate folder for 	此文件夹包含游戏文件。请另选一个文件夹用于 
+This folder overlaps with your 	此文件夹与你的 
+This game does not run here yet	此游戏尚无法在此运行
+This game does not run yet	此游戏尚无法运行
+This game has no save open.	此游戏未打开任何存档。
+This game only	仅此游戏
+This game sets its own frame rate, so there is nothing to choose.	此游戏会自行设置帧率，因此没有可选项。
+This game: this screen goes back to the layout for all games.\n\nAll games: the layout for all games goes back to the default on this screen. Games with their own layout keep it.	此游戏：此屏幕会恢复为所有游戏使用的布局。\n\n所有游戏：所有游戏的布局会恢复为此屏幕的默认值。拥有独立布局的游戏会保留自己的布局。
+This is a mod kit	这是模组套件
+This is for another game	这是用于另一个游戏的
+This is not a kit or a companion	这不是套件或伴侣
+This kit cannot be used	无法使用此套件
+This kit file could not be used.	无法使用此套件文件。
+This kit is experimental	此套件为实验性版本
+This kit is not signed	此套件未签名
+This kit is not signed.	此套件未签名。
+This kit is older	此套件版本较旧
+This kit is untested	此套件未经测试
+This kit needs 	此套件需要 
+This kit needs a newer app	此套件需要更新版本的应用
+This kit was not used: 	未使用此套件： 
+This menu	此菜单
+This older kit cannot be used	无法使用此旧版套件
+This phone cannot prove that this is the official app, so it cannot link to peanuts-native.dev yet. You can still share a log from Help.	此手机无法证明这是官方应用，因此尚无法关联到 peanuts-native.dev。你仍可在“帮助”中分享日志。
+This phone is not ready for the game, so its graphics setup cannot finish. 	此手机尚未为游戏做好准备，因此图形设置无法完成。 
+This phone lost the key of its peanuts-native.dev link. Link again in Settings, App, Account.	此手机丢失了其 peanuts-native.dev 关联的密钥。请在“设置 › 应用 › 账号”中重新关联。
+This save is not there any more.	此存档已不存在。
+This session	本次会话
+To build it again you need a kit.	要重新构建，需要一个套件。
+To peanuts-native.dev, as 	发送至 peanuts-native.dev，身份为 
+Too hot, so it slows down	温度过高，因此降速
+Too many tries from this network. Try again in an hour.	此网络的尝试次数过多。请在一小时后重试。
+Top centre	顶部中央
+Trusted creator	受信任的创作者
+Try a part of it	试试其中一部分
+Try it	试一下
+Turbo: press	连发：按下
+USB controller	USB 控制器
+Unlinked on this phone	已在此手机上取消关联
+Unpacking the kit	正在解包套件
+Unreadable feed data: 	无法读取更新源数据： 
+Unreadable feed verification response.	无法读取更新源验证响应。
+Up and down	纵向
+Up to date	已是最新
+Up to date.	已是最新。
+Update all	全部更新
+Update app	更新应用
+Update available, rebuild	有可用更新，需重新构建
+Update kit	更新套件
+Update kit (rebuild)	更新套件（重新构建）
+Update ready, no rebuild	更新已就绪，无需重新构建
+Update the app	更新应用
+Updates come by themselves. Your file stays on this device, so you can go back.	更新会自动推送。你的文件会留在此设备上，因此你可以返回。
+Updating shaders	正在更新着色器
+Use my file	使用我的文件
+Use your file?	使用你的文件？
+Vibration strength	震动强度
+Wait before it	之前的等待时间
+Wait before the next step	等待下一步
+Waiting for Wi-Fi	正在等待 Wi-Fi
+Waiting for the code to be approved…	正在等待代码获批…
+Waiting for the game to close	正在等待游戏关闭
+Waits for the app	等待应用
+Waits for the game to save.	等待游戏保存。
+What builds your games, up to date	构建游戏所需内容，保持最新
+What builds your games. New ones are not looked for	构建游戏所需内容。不会查找新的。
+What can happen	可能发生的情况
+What is sent	发送的内容
+What is wrong	哪里有问题
+What it can do	它可以做什么
+What the app needs to know of this game to build it: its settings, its shader list and its fixes. Kits get better without an app update.	应用要构建此游戏，需要了解它的这些信息：设置、着色器列表和修复项。构建套件无需更新应用即可变得更好。
+What this game uses is made ready before its next start, so nothing shows up late because of it. For this game.	此游戏使用的内容会在下次启动前准备就绪，因此不会因它而延迟出现。仅限此游戏。
+When the game starts, before its title screen	在游戏启动时，进入标题画面前
+Where a game's picture sits when it leaves black bars: drag it where you want it. Kept for each screen shape, for all games. In a game, with the companion beside it, Arrange screens moves and resizes both.	游戏画面去掉黑边后的位置：将其拖到所需位置。按每种屏幕形状记忆，适用于所有游戏。在游戏中，伴侣位于旁边时，使用“排列屏幕”可移动并调整两者的大小。
+Where do you want to go next?	接下来想去哪里？
+Where the game sits on this screen	游戏在此屏幕上的位置
+Where the menu opens.	菜单打开的位置。
+Where the picture sits in the free space of this screen.	画面在此屏幕空白区域中的位置。
+Where you left off	上次玩到的位置
+Whether the companion shows on the second screen, a TV or beside the game while it runs.	伴侣是否显示在第二块屏幕（电视）上，或在游戏运行时显示在游戏旁边。
+Which button does what in this game.	此游戏中各按钮的功能。
+Which touch layout this game uses: the one for all games, your own for it, or one its build kit brought. A kit's layout is never changed; editing it makes it yours.	此游戏使用哪种触控布局：所有游戏通用的布局、你为此游戏自定义的布局，或它的构建套件自带的布局。套件布局绝不会被更改；编辑后便会成为你自己的布局。
+While building	构建期间
+While playing	游玩期间
+With game version 	游戏版本： 
+Won't start	无法启动
+Write a note for next time	写条备注，下次查看
+Writes a test report with your phone, GPU, driver and versions, for others with the same GPU. You send it yourself.	生成一份测试报告，包含你的手机、GPU、驱动和版本，供拥有相同 GPU 的其他人参考。由你自行发送。
+Yes, start again	是的，重新开始
+You are back at your save	你已回到存档。
+You can send a new report with the log	你可以附上日志发送新报告
+You have sent no reports yet. Send one from a game's Send, or from Settings, Help, Send log.	你尚未发送任何报告。可在游戏的“发送”中发送，或在设置 › 帮助 › 发送日志中发送。
+You have this companion already	你已有此伴侣
+You have this kit already	你已有此构建套件
+You keep this one. 	你保留了这一个。 
+You played 	你游玩了 
+You played it? Help › Report how it runs… on the game's page adds your device.	你玩过了？在游戏页面的“帮助 › 报告运行情况…”中添加你的设备。
+You see its updates here. Your file stays on this device, so you can go back.	你可以在此处查看它的更新。你的文件保留在此设备上，因此可以随时返回。
+You start where the game saved, not at the exact moment of the picture.	你会从游戏保存的位置开始，而不是画面中的确切时刻。
+You use 	你使用的是 
+You use a kit from a file. The project has checked one for this game now and signed it.	你使用的是来自文件的套件。项目现已为此游戏校验并签名了一个套件。
+You use a kit from a file. The signed one is here now.	你使用的是来自文件的套件。已签名的套件现已在此。
+You use one from a file. The catalog has a companion for this game now, and the app can check it.	你使用的是文件中的套件。目录现已为此游戏提供伴侣，应用可以对其进行检查。
+You use the signed kit now	你现在使用的是已签名的套件
+Your .zip stays where it is. The app tells you when a signed kit comes out.	你的 .zip 文件会留在原处。有已签名的套件发布时，应用会通知你。
+Your file calls itself 	你的文件自称 
+Your file is not signed. peanuts-kits has a signed kit 	你的文件未签名。peanuts-kits 有已签名的套件 
+Your games show here once they are in the library	你的游戏进入库后就会显示在这里
+Your kit is signed now	你的套件现已签名
+Your note	你的备注
+Your note for this game. You see it when you come back.	你为此游戏写的备注。回来时你会看到它。
+Your own	自定义
+Your own Switch games, built for this device. Five short steps: file access, your keys, your firmware, your games and their updates.	你自己的 Switch 游戏，专为此设备构建。五个简短步骤：文件访问、你的密钥、你的固件、你的游戏及其更新。
+Your own backup	你自己的备份
+Your own vibration	自定义振动
+Your own: 	自定义： 
+Your report about this game is marked fixed in 0.2.3-zh.1, the version you have. Play it, then say whether it works now.	你关于此游戏的报告在 0.2.3-zh.1（你当前的版本）中被标记为已修复。请游玩，然后说明现在是否正常。
+Your report about this game is marked fixed in the version you have: play it, then say Fixed or Still broken.	你关于此游戏的报告在你当前的版本中被标记为已修复：请游玩，然后选择“已修复”或“仍有问题”。
+Your report is marked fixed in 0.2.3-zh.1, the version you have. Play it, then say whether it works now.	你的报告在 0.2.3-zh.1（你当前的版本）中被标记为已修复。请游玩，然后说明现在是否正常。
+Your report is marked fixed in 0.2.3-zh.1: does it work now?	你的报告在 0.2.3-zh.1 中被标记为已修复：现在正常吗？
+Your reports on peanuts-native.dev	你在 peanuts-native.dev 上的报告
+Your reports on peanuts-native.dev with their review, replies and the versions that fix them. A fix in the version you have asks you to try again. Shows only in builds with the site link.	你在 peanuts-native.dev 上的报告，包括审核、回复以及修复它们的版本。若修复属于你当前的版本，应用会请你再试一次。仅在带网站链接的构建中显示。
+Your reports, their replies and fixes to try	你的报告、回复及可尝试的修复
+Your save before you went back	你回退之前的存档
+Your save is as it was. That one could not be brought back.	你的存档保持原样。那个存档无法恢复。
+Your save is as it was: the start took too long to go back. Pick the save again.	你的存档保持原样：启动耗时过长，无法回退。请重新选择存档。
+Your test report	你的测试报告
+ZeroFG (built in)	ZeroFG（内置）
+ZeroFG is built in and needs no file.	ZeroFG 已内置，无需文件。
+\nFixed in 	\n修复于 
+\nHidden on the site	\n已在网站上隐藏
+\nNo log.	\n无日志。
+\nNot this game's save: an earlier app version looked in a folder the game does not use	\n不是此游戏的存档：较早版本的应用曾查找游戏未使用的文件夹
+\nThe log, as 	\n日志，显示为 
+\n[Share build log: 	\n[分享构建日志： 
+\n\nAll games of this collection share one save. This changes it for 	\n\n此合集的所有游戏共用一个存档。这会将它的使用范围改为 
+\n\nNot copied (folder also holds game files): 	\n\n未复制（文件夹中还包含游戏文件）： 
+\n\nReports you send while this user plays go to that account.	\n\n此用户游玩期间你发送的报告会归入该账户。
+a base game	基础游戏
+a base game and update	基础游戏和更新
+a build folder: 	一个构建文件夹： 
+a few minutes to over half an hour	几分钟到半个多小时
+a newer app	较新的应用
+a signed kit for a file of yours	一个适用于你文件的已签名套件
+amiibo: 	amiibo： 
+an update	一个更新
+app storage	应用存储
+base game	基础游戏
+battery below 20 % and not charging	电量低于 20 % 且未在充电
+build folder	构建文件夹
+build folder: 	构建文件夹： 
+build kit 	构建套件 
+build kit: downloading 	构建套件：正在下载 
+build kit: none downloaded (	构建套件：未下载任何套件（
+build kit: the .pnk kit 	构建套件：.pnk 套件 
+build kit: the .pnk kit changed since this build started: its code, shaders and pack are made again	构建套件：自此次构建开始以来，.pnk 套件已发生变化：其代码、着色器和包将重新生成
+build kit: the lists for a start's shaders were not kept: 	构建套件：启动所需的着色器列表未保留： 
+build kit: the signed .pnk kit of 	构建套件：已签名的 .pnk 套件 
+build kits: the releases' index is not one for 0.2.3-zh.1: kept the one in hand	构建套件：发布版本的索引不适用于 0.2.3-zh.1：已保留手头的索引
+build kits: the releases' manifest is not one for 0.2.3-zh.1: kept the one in hand	构建套件：发布版本的清单不适用于 0.2.3-zh.1：已保留手头的清单
+build tag	构建标签
+by you	由你
+chip id	芯片 ID
+companion of 	伴侣 
+companion: 	伴侣： 
+delegations.toml fetch failed: 	delegations.toml 获取失败： 
+error detail	错误详情
+every update	所有更新
+failed (	失败（
+fix offered	建议修复
+fps now	当前 fps
+fps on average	平均 fps
+game file	游戏文件
+game folder: 	游戏文件夹： 
+game wait.	游戏等待。
+games wait.	游戏等待。
+import: cannot delete 	导入：无法删除 
+import: cannot mark 	导入：无法标记 
+import: compressed files: 	导入：压缩文件： 
+import: done in 	导入：完成，用时 
+import: not needed, the base is a .nup, a dump or a plaintext NSP, used in place	导入：无需导入，基础文件是 .nup、转储或纯文本 NSP，将就地使用
+import: the pack 	导入：包 
+in the first minute	在第一分钟
+input: USB controller 	输入：USB 控制器 
+installed .pnk kit for 	已安装的 .pnk 套件（适用于 
+it adds 	它添加了 
+it is not signed and brings code patches (patches.tsv) for a game this app has none for: only a signed kit may add them	它未签名，并为应用尚无补丁的游戏携带代码补丁（patches.tsv）：只有已签名的套件才能添加它们
+it is not signed and changes the game's 	它未签名，并且更改了游戏的 
+it is not signed and changes the game's code patches (patches.tsv): only a signed kit may change them	它未签名，并且更改了游戏的代码补丁（patches.tsv）：只有已签名的套件才能更改它们
+its colour designs	它的配色设计
+its controller layout names no game	它的控制器布局未指定任何游戏
+its controller settings were not kept: 	它的控制器设置未保留： 
+its editor background	它的编辑器背景
+its end	它的结尾
+its folder	它的文件夹
+its frame rate (	它的帧率（
+its game.tsv has a control character (U+%04X) that would end a line for the packer	它的 game.tsv 含有一个控制字符（U+%04X），打包器会将其视为行尾
+its game.tsv is not UTF-8 text	它的 game.tsv 不是 UTF-8 文本
+its index row has 	它的索引行包含 
+its job is 	它的作业状态为 
+its other games	它的其他游戏
+its skin 	它的皮肤 
+larger than 16 MB	大于 16 MB
+larger than 256 KiB	大于 256 KiB
+larger than 40 MB	大于 40 MB
+larger than 8388608 bytes	大于 8388608 字节
+left as they are: 	保持原样： 
+left out	未纳入
+libpeanuts_pack.so is missing from this APK, which every build carries (peanuts-docs/development/rust.md): 	此 APK 缺少 libpeanuts_pack.so，而每个构建都应包含它（peanuts-docs/development/rust.md）： 
+looked in	查找位置
+made by	制作者
+memory level	内存级别
+mod arguments	模组参数
+mod kits: 	模组套件： 
+modded prepare: job 	带模组的准备：任务 
+newest run	最新运行
+no DLC	无 DLC
+no FG	无帧生成
+no Lossless.dll	无 Lossless.dll
+no controller layout for this game	此游戏没有手柄布局
+no internet	无网络
+no job	无任务
+no progress for 	已无进展 
+no record	无记录
+none chosen	未选择
+not plugged in with 40 % or more	未接通电源或电量不足 40 %
+one tap presses several buttons in turn	点按一次会依次按下多个按键
+only what is new	仅下载新增内容
+pack engine	打包引擎
+pause readings	暂停读数
+peanuts-kits signed kit feed	peanuts-kits 签名套件源
+peanuts-native.dev could not be reached, so the link still exists there. To end it, sign in at peanuts-native.dev and revoke this phone's token on your account page.	无法连接 peanuts-native.dev，因此关联仍保留在该网站上。要解除关联，请登录 peanuts-native.dev，并在账户页面撤销此手机的令牌。
+peanuts-native.dev could not be reached. Check the connection and try again.	无法连接 peanuts-native.dev。请检查网络连接并重试。
+peanuts-native.dev could not be reached. This is what the app had.	无法连接 peanuts-native.dev。这是应用此前获取的内容。
+peanuts-native.dev does not list 	peanuts-native.dev 未列出 
+peanuts-native.dev no longer accepts this phone's link. Link again in Settings, App, Account; the report waits.	peanuts-native.dev 不再接受此手机的关联。请在设置 › 应用 › 账户中重新关联；报告正在等待。
+pnk feed: 	pnk 源： 
+pnk kit of 	以下项目的 pnk 套件： 
+prepare: job 	准备：任务 
+prepare: redoing 	准备：正在重做 
+prepare: the shaders of 	准备：以下对象的着色器 
+prepare: the unfinished build beside the game files is 	准备：游戏文件旁未完成的构建属于 
+presses again and again	反复连续按下
+processes now	当前进程
+queue: paused	队列：已暂停
+rapid fire on 	连发开启： 
+resumed, it was 	已恢复，之前为 
+revocations.toml fetch failed: 	revocations.toml 获取失败： 
+runtime shaders: 	运行时着色器： 
+runtime shaders: only 	运行时着色器：仅 
+same end	相同结束方式
+save timeline	存档时间线
+save timeline: back at 	存档时间线：已回到 
+save timeline: starts again from 	存档时间线：重新开始于 
+shader chains	着色器链
+stopped (	已停止（
+takes in: 	包含： 
+the app	应用
+the check failed 	检查失败 
+the game file is damaged: 	游戏文件已损坏： 
+the game's shaders	游戏的着色器
+the launcher's list: 	启动器的列表： 
+the layout of 	以下游戏的布局： 
+the saved split predates DLC discovery for this input: scanning again	已保存的拆分早于此输入发现 DLC 的时间：正在重新扫描
+this app's version (	此应用版本（
+times in	次，间隔
+unreadable trust answer	无法读取信任响应
+work folder 	工作文件夹 
+your own 	你自己的 

@@ -1,0 +1,200 @@
+Better: the signed kit 
+Black or blank screen
+Bottom centre
+Brings the picture to the size of your screen.
+Build Kits
+Build again to use it
+Build kit catalog synced
+Build kit from an older .zip
+Build kit sync failed
+Build kits end in .pnk, older ones in .zip, and companions in .dsmod.zip.
+Build log
+Build needed, the build kit changed
+Build summary: 
+Build the game
+Built with an unsigned kit. Rebuild with its signed kit
+Bundled root_keys.toml is missing.
+CPU clocks
+Change and use it
+Change the file
+Change the old file
+Change the old file?
+Changing the older kit
+Check now looks what is there
+Checked by the project, and it gets its updates by itself.
+Checked by the project, and unchanged since.
+Checked by the project, with the fixes made since.
+Checking and putting it in place
+Checking every part
+Checking every part of it
+Checking it and putting it in place
+Checking kit feed
+Checking the file
+Checking the new .pnk
+Checking the signature
+Checking the signature and putting it in place
+Checks your reports once a day and shows a notice when one gets a reply, a review or a fix. Asks to show notifications when you turn it on.
+Choose what the overlay shows.
+Clear shows more in motion and may flicker.
+Companions are pages made for one game that show while you play, like its map, items or stats: on a second screen, beside the game or from the in-game menu. Install, update or remove them here, also from a .dsmod.zip file without the internet.
+Contacting the signed .pnk kit feed.
+Controls, gyro or touch
+Converted cheats
+Could not change 
+Could not reach peanuts-kits.
+Crisp click
+Delete download
+Did it work before?
+Does not run
+Don't show for this game version again
+Double click
+Down to 
+Download again
+Download companions
+Download failed.
+Download is off, so nothing is downloaded.
+Download kits
+Download now
+Downloaded, not in use yet
+Downloading the signed kit
+Downloading, 
+Drag the game to move it, for all games on this screen
+Draws frames between the game's own, for smoother motion with a little more input delay. ZeroFG is built in. LSFG uses your own Lossless.dll.
+Draws frames between the game's own, for smoother motion with a little more input delay. ZeroFG is built in. LSFG uses your own Lossless.dll. Default follows Settings.
+EEE HH:mm
+Enable auto sync
+Ended by signal 
+Every .pnk build kit is verified against bundled root keys and signed delegation and revocation lists before installation. Outdated or revoked signatures are refused.
+Every control on this screen goes back to its default place and size.
+Every edge as crisp as it gets.
+Every game without a mapping of its own
+Every kit here works with this app
+Every kit is signed, and the app checks it before it uses it.
+Every part matches the checksum of the catalog.
+Every time
+Everything is up to date
+Everything, with GPU, CPU and memory.
+Failed because a game file cannot be read
+Failed to apply remote trust update: 
+Failed to download kit.
+Feed JSON exceeds 16 MiB limit.
+Feed manifest exceeds 16 MiB limit.
+Feed manifest is empty.
+Feed serial must be a positive integer.
+Feed serial rollback refused (
+Feed signature verification failed.
+Feed timestamp is not valid RFC 3339 timestamp.
+Feed timestamp rollback refused (
+Feed verification failed.
+Fit keeps the game's shape, Stretch fills the screen
+Five steps, about a minute. Everything can be changed later in Settings.
+Fixed, 2x
+Flicker, glow, particles or effects look wrong
+For all games. A game can have its own choice in the in-game menu
+For each frame the game draws.
+For testers: the window and the 3D scene set apart
+For this game, at once and at its next starts. Off keeps it black, which saves battery.
+For your games
+Frame generation without Lossless.dll
+Frame rate limit: 
+Frame time
+Frame time graph
+Frames shown
+Free space
+From a file, not checked
+From a file, not checked.
+From a file, not signed
+From a file, not signed.
+From a file, not signed. It stays on this device.
+From a file. The catalog has it now
+From a file. The signed kit is here now
+From a file. You keep it
+From the next start
+Full speed below 60 fps
+GPU load and clock
+Game stopped: 
+Games you do not have yet
+Get it anyway
+Get it now, use it after the app update
+Get kit
+Getting the kit
+Getting the signed kit
+Go back to a save
+Go back to my file
+Go back to this save
+Heat dot
+Heavy thud
+Held at 
+Helps others with your GPU
+Hide while the bottom screen shows stats
+Hold the button for
+How often
+How small the game may draw for a moment when a scene gets heavy.
+How strongly the buttons cover the game.
+How strongly the game answers when you tilt.
+How the overlay looks and where it sits.
+How wide the menu is and how high its rows are.
+I can play it
+I can play it, but something is wrong
+I don't know
+I trust this file
+If you keep your file
+If you switch
+Imagination's driver
+Import .pnk kit
+Import a .pnk kit
+Import a file
+Import a file puts it here
+In the game's menus
+Install the companion too
+Install when it closes
+Invalid feed URL: 
+Invert left / right
+Invert right stick left / right
+Invert right stick up / down
+Invert up / down
+It belongs to a mod, not to the game. The app puts it with the mod.
+It can be downloaded again at any time.
+It can change the settings and shader lists of this game. It cannot change the game's code, the app refuses that without a signature.
+It cannot be read to its end. Copy or download it again.
+It changes the code of the game. Only a signed kit may do that.
+It changes the code of the game. Only signed kits may do that.
+It did not work
+It does not start, or it closes
+It goes on when you leave this page or close the app. The tile on top shows how far it is.
+It holds code. A kit may only bring tables and settings.
+It is
+It is about your last run. If you changed the driver since then, correct it. The form asks for the log too: Share log… saves it.
+It is deleted from this device. The game and its saves stay.
+It is different from your file, so build the game again to use it. Your saves stay.
+It is for 
+It is gone from the app. Your own copy of the file is not touched.
+It is not signed then
+It never worked, or this is the first try
+It runs slowly, stutters or the frame rate drops
+It stays on this device.
+It uses something this app does not have yet.
+It was built with an unsigned build kit, which the app no longer uses. Rebuild it with its signed kit. Nothing was deleted.
+It was tried on 
+It worked before I changed a setting, the driver or a mod
+It worked before a game update
+It worked in an older app version (say which in the notes)
+It works with app 
+Its signature is right.
+JSON at 
+Jobs (
+Keep for good
+Keep it for later
+Keep my file
+Keep the app open until then.
+Keep your games up to date?
+Keeps a copy each time the game saves, with its picture.
+Kept for good
+Kept for later, it waits on this device and is used after the app update.
+Kept when the game saved
+Kit and companion
+Kit available
+Kit available for 
+Kit download failed
+Kit feed check
+Kit feed updated (serial 

@@ -1,0 +1,197 @@
+Better: the signed kit 	更好的选择：已签名套件 
+Black or blank screen	黑屏或画面空白
+Bottom centre	底部居中
+Brings the picture to the size of your screen.	让画面适配屏幕大小。
+Build Kits	构建套件
+Build again to use it	重新构建后即可使用
+Build kit catalog synced	构建套件目录已同步
+Build kit from an older .zip	来自旧版 .zip 的构建套件
+Build kit sync failed	构建套件同步失败
+Build kits end in .pnk, older ones in .zip, and companions in .dsmod.zip.	构建套件使用 .pnk 扩展名，旧版使用 .zip，伴侣使用 .dsmod.zip。
+Build log	构建日志
+Build needed, the build kit changed	需要重新构建：构建套件已更改
+Build summary: 	构建摘要： 
+Build the game	构建游戏
+Built with an unsigned kit. Rebuild with its signed kit	使用未签名套件构建。请用已签名套件重新构建
+Bundled root_keys.toml is missing.	应用内置的 root_keys.toml 缺失。
+CPU clocks	CPU 频率
+Change and use it	转换并使用它
+Change the file	更换文件
+Change the old file	更换旧文件
+Change the old file?	更换旧文件？
+Changing the older kit	正在转换旧版套件
+Check now looks what is there	「立即检查」会查看现有内容
+Checked by the project, and it gets its updates by itself.	已由项目方检查，并会自动获取更新。
+Checked by the project, and unchanged since.	已由项目方检查，此后未改动。
+Checked by the project, with the fixes made since.	已由项目方检查，并包含此后完成的修复。
+Checking and putting it in place	正在检查并安装到位
+Checking every part	正在检查各个部分
+Checking every part of it	正在检查它的各个部分
+Checking it and putting it in place	正在检查它并安装到位
+Checking kit feed	正在检查套件源
+Checking the file	正在检查文件
+Checking the new .pnk	正在检查新 .pnk
+Checking the signature	正在校验签名
+Checking the signature and putting it in place	正在校验签名并安装到位
+Checks your reports once a day and shows a notice when one gets a reply, a review or a fix. Asks to show notifications when you turn it on.	每天检查一次你的报告，并在收到回复、审核或修复时显示通知。开启时会请求通知权限。
+Choose what the overlay shows.	选择覆盖层显示的内容。
+Clear shows more in motion and may flicker.	「清晰」会在运动中显示更多内容，但可能会闪烁。
+Companions are pages made for one game that show while you play, like its map, items or stats: on a second screen, beside the game or from the in-game menu. Install, update or remove them here, also from a .dsmod.zip file without the internet.	伴侣是为单个游戏制作的页面，会在游玩时显示地图、道具或统计等信息：可在第二块屏幕、游戏旁或游戏内菜单中查看。你可以在此安装、更新或移除它们，也可在无网络时通过 .dsmod.zip 文件安装。
+Contacting the signed .pnk kit feed.	正在连接已签名的 .pnk 套件源。
+Controls, gyro or touch	控制器、陀螺仪或触摸
+Converted cheats	转换后的金手指
+Could not change 	无法更改 
+Could not reach peanuts-kits.	无法连接 peanuts-kits。
+Crisp click	清脆咔哒
+Delete download	删除下载内容
+Did it work before?	之前是否正常工作过？
+Does not run	无法运行
+Don't show for this game version again	此游戏版本不再提示
+Double click	双击
+Down to 	降至 
+Download again	重新下载
+Download companions	下载伴侣
+Download failed.	下载失败。
+Download is off, so nothing is downloaded.	下载已关闭，因此不会下载任何内容。
+Download kits	下载套件
+Download now	立即下载
+Downloaded, not in use yet	已下载，尚未使用
+Downloading the signed kit	正在下载已签名套件
+Downloading, 	正在下载， 
+Drag the game to move it, for all games on this screen	拖动游戏来移动它，适用于此屏幕上的所有游戏
+Draws frames between the game's own, for smoother motion with a little more input delay. ZeroFG is built in. LSFG uses your own Lossless.dll.	在游戏自身帧之间插入画面，让运动更流畅，但会略微增加输入延迟。ZeroFG 已内置。LSFG 使用你自己的 Lossless.dll。
+Draws frames between the game's own, for smoother motion with a little more input delay. ZeroFG is built in. LSFG uses your own Lossless.dll. Default follows Settings.	在游戏自身帧之间插入画面，让运动更流畅，但会略微增加输入延迟。ZeroFG 已内置。LSFG 使用你自己的 Lossless.dll。默认跟随设置。
+Enable auto sync	启用自动同步
+Ended by signal 	被信号终止，信号编号 
+Every .pnk build kit is verified against bundled root keys and signed delegation and revocation lists before installation. Outdated or revoked signatures are refused.	每个 .pnk 构建套件在安装前都会对照内置的根密钥以及已签名的委托与撤销列表进行校验。过期或已撤销的签名将被拒绝。
+Every control on this screen goes back to its default place and size.	此屏幕上的所有控件都会恢复默认位置和大小。
+Every edge as crisp as it gets.	让每条边缘都达到最清晰的程度。
+Every game without a mapping of its own	所有没有独立按键映射的游戏
+Every kit here works with this app	这里的每个套件都适用于此应用
+Every kit is signed, and the app checks it before it uses it.	每个套件都有签名，应用会先检查再使用。
+Every part matches the checksum of the catalog.	每个部分都与目录中的校验和相符。
+Every time	每次都会
+Everything is up to date	全部已是最新
+Everything, with GPU, CPU and memory.	全部信息，包括 GPU、CPU 和内存。
+Failed because a game file cannot be read	因无法读取游戏文件而失败
+Failed to apply remote trust update: 	无法应用远程信任更新： 
+Failed to download kit.	无法下载套件。
+Feed JSON exceeds 16 MiB limit.	套件源 JSON 超过 16 MiB 上限。
+Feed manifest exceeds 16 MiB limit.	套件源清单超过 16 MiB 上限。
+Feed manifest is empty.	套件源清单为空。
+Feed serial must be a positive integer.	套件源序列号必须为正整数。
+Feed serial rollback refused (	套件源序列号回退被拒绝（
+Feed signature verification failed.	套件源签名校验失败。
+Feed timestamp is not valid RFC 3339 timestamp.	套件源时间戳不是有效的 RFC 3339 时间戳。
+Feed timestamp rollback refused (	套件源时间戳回退被拒绝（
+Feed verification failed.	套件源校验失败。
+Fit keeps the game's shape, Stretch fills the screen	「适应」保持游戏原有形状，「拉伸」填满屏幕
+Five steps, about a minute. Everything can be changed later in Settings.	五个步骤，约需一分钟。之后可在设置中随时更改。
+Fixed, 2x	固定，2x
+Flicker, glow, particles or effects look wrong	闪烁、辉光、粒子或特效显示异常
+For all games. A game can have its own choice in the in-game menu	适用于所有游戏。游戏可在游戏内菜单中单独选择
+For each frame the game draws.	针对游戏绘制的每一帧。
+For testers: the window and the 3D scene set apart	供测试者使用：将窗口与 3D 场景分开设置
+For this game, at once and at its next starts. Off keeps it black, which saves battery.	对此游戏立即生效，并在之后每次启动时继续生效。关闭后保持黑屏，可节省电量。
+For your games	适用于你的游戏
+Frame generation without Lossless.dll	无需 Lossless.dll 的帧生成
+Frame rate limit: 	帧率上限： 
+Frame time	帧时间
+Frame time graph	帧时间图表
+Frames shown	显示的帧数
+Free space	可用空间
+From a file, not checked	来自文件，未经检查
+From a file, not checked.	来自文件，未经检查。
+From a file, not signed	来自文件，未签名
+From a file, not signed.	来自文件，未签名。
+From a file, not signed. It stays on this device.	来自文件，未签名。它会保留在此设备上。
+From a file. The catalog has it now	来自文件。目录现已收录
+From a file. The signed kit is here now	来自文件。已签名套件现已可用
+From a file. You keep it	来自文件。由你自行保留
+From the next start	从下次启动起
+Full speed below 60 fps	低于 60 fps 时全速运行
+GPU load and clock	GPU 负载与频率
+Game stopped: 	游戏已停止： 
+Games you do not have yet	你尚未拥有的游戏
+Get it anyway	仍然获取
+Get it now, use it after the app update	现在获取，待应用更新后使用
+Get kit	获取套件
+Getting the kit	正在获取套件
+Getting the signed kit	正在获取已签名套件
+Go back to a save	回到某个存档
+Go back to my file	回到我的文件
+Go back to this save	回到此存档
+Heat dot	温度圆点
+Heavy thud	沉重闷响
+Held at 	固定在 
+Helps others with your GPU	用你的 GPU 帮助其他人
+Hide while the bottom screen shows stats	下屏显示统计信息时隐藏
+Hold the button for	按住按钮的时长
+How often	发生频率
+How small the game may draw for a moment when a scene gets heavy.	场景繁重时，允许游戏暂时将画面缩小到什么程度。
+How strongly the buttons cover the game.	按钮遮盖游戏画面的程度。
+How strongly the game answers when you tilt.	倾斜设备时，游戏的响应强度。
+How the overlay looks and where it sits.	覆盖层的外观和显示位置。
+How wide the menu is and how high its rows are.	菜单的宽度和各行的高度。
+I can play it	可以正常游玩
+I can play it, but something is wrong	能玩，但有些问题
+I don't know	我不知道
+I trust this file	我信任此文件
+If you keep your file	如果你保留自己的文件
+If you switch	如果切换
+Imagination's driver	Imagination 驱动
+Import .pnk kit	导入 .pnk 套件
+Import a .pnk kit	导入一个 .pnk 套件
+Import a file	导入文件
+Import a file puts it here	导入文件后会显示在这里
+In the game's menus	在游戏菜单中
+Install the companion too	同时安装伴侣
+Install when it closes	关闭后安装
+Invalid feed URL: 	无效的套件源 URL： 
+Invert left / right	左右反转
+Invert right stick left / right	右摇杆左右反转
+Invert right stick up / down	右摇杆上下反转
+Invert up / down	上下反转
+It belongs to a mod, not to the game. The app puts it with the mod.	它属于某个模组，而非游戏。应用会将它随模组一起放置。
+It can be downloaded again at any time.	它可以随时重新下载。
+It can change the settings and shader lists of this game. It cannot change the game's code, the app refuses that without a signature.	它可以更改此游戏的设置和着色器列表，但不能更改游戏代码，没有签名时应用会拒绝。
+It cannot be read to its end. Copy or download it again.	无法读到文件末尾。请重新复制或下载。
+It changes the code of the game. Only a signed kit may do that.	它会更改游戏代码。只有已签名套件才能这样做。
+It changes the code of the game. Only signed kits may do that.	它会更改游戏代码。只有已签名套件才能这样做。
+It did not work	未成功
+It does not start, or it closes	无法启动，或者会关闭
+It goes on when you leave this page or close the app. The tile on top shows how far it is.	离开此页面或关闭应用后，它会继续进行。顶部的卡片会显示进度。
+It holds code. A kit may only bring tables and settings.	它包含代码。套件只能提供数据表和设置。
+It is	它
+It is about your last run. If you changed the driver since then, correct it. The form asks for the log too: Share log… saves it.	它与你上一次运行有关。如果你之后更改过驱动，请更正相关信息。表单还会要求提供日志：点按「分享日志…」即可保存。
+It is deleted from this device. The game and its saves stay.	它会从此设备删除。游戏及其存档会保留。
+It is different from your file, so build the game again to use it. Your saves stay.	它与你的文件不同，因此请重新构建游戏后再使用。你的存档会保留。
+It is for 	它属于 
+It is gone from the app. Your own copy of the file is not touched.	它已从应用中移除。你自己的文件副本不会被改动。
+It is not signed then	那么它未经签名
+It never worked, or this is the first try	从未成功过，或者这是首次尝试
+It runs slowly, stutters or the frame rate drops	运行缓慢、卡顿或帧率下降
+It stays on this device.	它会保留在此设备上。
+It uses something this app does not have yet.	它使用了此应用尚不支持的功能。
+It was built with an unsigned build kit, which the app no longer uses. Rebuild it with its signed kit. Nothing was deleted.	它是用未签名构建套件构建的，这类套件应用已不再使用。请用其已签名套件重新构建。没有删除任何内容。
+It was tried on 	它曾在 
+It worked before I changed a setting, the driver or a mod	在更改设置、驱动或模组之前能正常工作
+It worked before a game update	在游戏更新之前能正常工作
+It worked in an older app version (say which in the notes)	在较早的应用版本中能正常工作（请在备注中说明版本）
+It works with app 	它需要应用 
+Its signature is right.	它的签名正确。
+Keep for good	永久保留
+Keep it for later	稍后保留
+Keep my file	保留我的文件
+Keep the app open until then.	在此之前请保持应用开启。
+Keep your games up to date?	要让游戏保持最新吗？
+Keeps a copy each time the game saves, with its picture.	每次游戏存档时都会保留一份副本，并附带画面。
+Kept for good	已永久保留
+Kept for later, it waits on this device and is used after the app update.	已留待稍后，它会保存在此设备上，并在应用更新后使用。
+Kept when the game saved	游戏存档时保留
+Kit and companion	套件与伴侣
+Kit available	套件可用
+Kit available for 	有可用套件： 
+Kit download failed	套件下载失败
+Kit feed check	套件源检查
+Kit feed updated (serial 	套件源已更新（序列号 

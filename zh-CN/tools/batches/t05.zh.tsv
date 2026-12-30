@@ -1,0 +1,155 @@
+Wait before the next step	等待下一步
+Waiting for Wi-Fi	正在等待 Wi-Fi
+Waiting for the code to be approved…	正在等待代码获批…
+Waiting for the game to close	正在等待游戏关闭
+Waits for the app	等待应用
+Waits for the game to save.	等待游戏保存。
+What builds your games, up to date	构建游戏所需内容，保持最新
+What builds your games. New ones are not looked for	构建游戏所需内容。不会查找新的。
+What can happen	可能发生的情况
+What is sent	发送的内容
+What is wrong	哪里有问题
+What it can do	它可以做什么
+What the app needs to know of this game to build it: its settings, its shader list and its fixes. Kits get better without an app update.	应用要构建此游戏，需要了解它的这些信息：设置、着色器列表和修复项。构建套件无需更新应用即可变得更好。
+What this game uses is made ready before its next start, so nothing shows up late because of it. For this game.	此游戏使用的内容会在下次启动前准备就绪，因此不会因它而延迟出现。仅限此游戏。
+When the game starts, before its title screen	在游戏启动时，进入标题画面前
+Where a game's picture sits when it leaves black bars: drag it where you want it. Kept for each screen shape, for all games. In a game, with the companion beside it, Arrange screens moves and resizes both.	游戏画面去掉黑边后的位置：将其拖到所需位置。按每种屏幕形状记忆，适用于所有游戏。在游戏中，伴侣位于旁边时，使用“排列屏幕”可移动并调整两者的大小。
+Where do you want to go next?	接下来想去哪里？
+Where the game sits on this screen	游戏在此屏幕上的位置
+Where the menu opens.	菜单打开的位置。
+Where the picture sits in the free space of this screen.	画面在此屏幕空白区域中的位置。
+Where you left off	上次玩到的位置
+Whether the companion shows on the second screen, a TV or beside the game while it runs.	伴侣是否显示在第二块屏幕（电视）上，或在游戏运行时显示在游戏旁边。
+Which button does what in this game.	此游戏中各按钮的功能。
+Which touch layout this game uses: the one for all games, your own for it, or one its build kit brought. A kit's layout is never changed; editing it makes it yours.	此游戏使用哪种触控布局：所有游戏通用的布局、你为此游戏自定义的布局，或它的构建套件自带的布局。套件布局绝不会被更改；编辑后便会成为你自己的布局。
+While building	构建期间
+While playing	游玩期间
+With game version 	游戏版本： 
+Won't start	无法启动
+Write a note for next time	写条备注，下次查看
+Writes a test report with your phone, GPU, driver and versions, for others with the same GPU. You send it yourself.	生成一份测试报告，包含你的手机、GPU、驱动和版本，供拥有相同 GPU 的其他人参考。由你自行发送。
+Yes, start again	是的，重新开始
+You are back at your save	你已回到存档。
+You can send a new report with the log	你可以附上日志发送新报告
+You have sent no reports yet. Send one from a game's Send, or from Settings, Help, Send log.	你尚未发送任何报告。可在游戏的“发送”中发送，或在设置 › 帮助 › 发送日志中发送。
+You have this companion already	你已有此伴侣
+You have this kit already	你已有此构建套件
+You keep this one. 	你保留了这一个。 
+You played 	你游玩了 
+You played it? Help › Report how it runs… on the game's page adds your device.	你玩过了？在游戏页面的“帮助 › 报告运行情况…”中添加你的设备。
+You see its updates here. Your file stays on this device, so you can go back.	你可以在此处查看它的更新。你的文件保留在此设备上，因此可以随时返回。
+You start where the game saved, not at the exact moment of the picture.	你会从游戏保存的位置开始，而不是画面中的确切时刻。
+You use 	你使用的是 
+You use a kit from a file. The project has checked one for this game now and signed it.	你使用的是来自文件的套件。项目现已为此游戏校验并签名了一个套件。
+You use a kit from a file. The signed one is here now.	你使用的是来自文件的套件。已签名的套件现已在此。
+You use one from a file. The catalog has a companion for this game now, and the app can check it.	你使用的是文件中的套件。目录现已为此游戏提供伴侣，应用可以对其进行检查。
+You use the signed kit now	你现在使用的是已签名的套件
+Your .zip stays where it is. The app tells you when a signed kit comes out.	你的 .zip 文件会留在原处。有已签名的套件发布时，应用会通知你。
+Your file calls itself 	你的文件自称 
+Your file is not signed. peanuts-kits has a signed kit 	你的文件未签名。peanuts-kits 有已签名的套件 
+Your games show here once they are in the library	你的游戏进入库后就会显示在这里
+Your kit is signed now	你的套件现已签名
+Your note	你的备注
+Your note for this game. You see it when you come back.	你为此游戏写的备注。回来时你会看到它。
+Your own	自定义
+Your own Switch games, built for this device. Five short steps: file access, your keys, your firmware, your games and their updates.	你自己的 Switch 游戏，专为此设备构建。五个简短步骤：文件访问、你的密钥、你的固件、你的游戏及其更新。
+Your own backup	你自己的备份
+Your own vibration	自定义振动
+Your own: 	自定义： 
+Your report about this game is marked fixed in 0.2.3-zh.1, the version you have. Play it, then say whether it works now.	你关于此游戏的报告在 0.2.3-zh.1（你当前的版本）中被标记为已修复。请游玩，然后说明现在是否正常。
+Your report about this game is marked fixed in the version you have: play it, then say Fixed or Still broken.	你关于此游戏的报告在你当前的版本中被标记为已修复：请游玩，然后选择“已修复”或“仍有问题”。
+Your report is marked fixed in 0.2.3-zh.1, the version you have. Play it, then say whether it works now.	你的报告在 0.2.3-zh.1（你当前的版本）中被标记为已修复。请游玩，然后说明现在是否正常。
+Your report is marked fixed in 0.2.3-zh.1: does it work now?	你的报告在 0.2.3-zh.1 中被标记为已修复：现在正常吗？
+Your reports on peanuts-native.dev	你在 peanuts-native.dev 上的报告
+Your reports on peanuts-native.dev with their review, replies and the versions that fix them. A fix in the version you have asks you to try again. Shows only in builds with the site link.	你在 peanuts-native.dev 上的报告，包括审核、回复以及修复它们的版本。若修复属于你当前的版本，应用会请你再试一次。仅在带网站链接的构建中显示。
+Your reports, their replies and fixes to try	你的报告、回复及可尝试的修复
+Your save before you went back	你回退之前的存档
+Your save is as it was. That one could not be brought back.	你的存档保持原样。那个存档无法恢复。
+Your save is as it was: the start took too long to go back. Pick the save again.	你的存档保持原样：启动耗时过长，无法回退。请重新选择存档。
+Your test report	你的测试报告
+ZeroFG (built in)	ZeroFG（内置）
+ZeroFG is built in and needs no file.	ZeroFG 已内置，无需文件。
+\nFixed in 	\n修复于 
+\nHidden on the site	\n已在网站上隐藏
+\nNo log.	\n无日志。
+\nNot this game's save: an earlier app version looked in a folder the game does not use	\n不是此游戏的存档：较早版本的应用曾查找游戏未使用的文件夹
+\nThe log, as 	\n日志，显示为 
+\n[Share build log: 	\n[分享构建日志： 
+\n\nAll games of this collection share one save. This changes it for 	\n\n此合集的所有游戏共用一个存档。这会将它的使用范围改为 
+\n\nNot copied (folder also holds game files): 	\n\n未复制（文件夹中还包含游戏文件）： 
+\n\nReports you send while this user plays go to that account.	\n\n此用户游玩期间你发送的报告会归入该账户。
+a base game	基础游戏
+a base game and update	基础游戏和更新
+a build folder: 	一个构建文件夹： 
+a few minutes to over half an hour	几分钟到半个多小时
+a newer app	较新的应用
+a signed kit for a file of yours	一个适用于你文件的已签名套件
+amiibo: 	amiibo： 
+an update	一个更新
+app storage	应用存储
+base game	基础游戏
+battery below 20 % and not charging	电量低于 20 % 且未在充电
+build folder	构建文件夹
+build folder: 	构建文件夹： 
+build kit 	构建套件 
+build kit: downloading 	构建套件：正在下载 
+build kit: none downloaded (	构建套件：未下载任何套件（
+build kit: the .pnk kit 	构建套件：.pnk 套件 
+build kit: the .pnk kit changed since this build started: its code, shaders and pack are made again	构建套件：自此次构建开始以来，.pnk 套件已发生变化：其代码、着色器和包将重新生成
+build kit: the lists for a start's shaders were not kept: 	构建套件：启动所需的着色器列表未保留： 
+build kit: the signed .pnk kit of 	构建套件：已签名的 .pnk 套件 
+build kits: the releases' index is not one for 0.2.3-zh.1: kept the one in hand	构建套件：发布版本的索引不适用于 0.2.3-zh.1：已保留手头的索引
+build kits: the releases' manifest is not one for 0.2.3-zh.1: kept the one in hand	构建套件：发布版本的清单不适用于 0.2.3-zh.1：已保留手头的清单
+build tag	构建标签
+by you	由你
+chip id	芯片 ID
+companion of 	伴侣 
+companion: 	伴侣： 
+delegations.toml fetch failed: 	delegations.toml 获取失败： 
+error detail	错误详情
+every update	所有更新
+failed (	失败（
+fix offered	建议修复
+fps now	当前 fps
+fps on average	平均 fps
+game file	游戏文件
+game folder: 	游戏文件夹： 
+game wait.	游戏等待。
+games wait.	游戏等待。
+import: cannot delete 	导入：无法删除 
+import: cannot mark 	导入：无法标记 
+import: compressed files: 	导入：压缩文件： 
+import: done in 	导入：完成，用时 
+import: not needed, the base is a .nup, a dump or a plaintext NSP, used in place	导入：无需导入，基础文件是 .nup、转储或纯文本 NSP，将就地使用
+import: the pack 	导入：包 
+in the first minute	在第一分钟
+input: USB controller 	输入：USB 控制器 
+installed .pnk kit for 	已安装的 .pnk 套件（适用于 
+it adds 	它添加了 
+it is not signed and brings code patches (patches.tsv) for a game this app has none for: only a signed kit may add them	它未签名，并为应用尚无补丁的游戏携带代码补丁（patches.tsv）：只有已签名的套件才能添加它们
+it is not signed and changes the game's 	它未签名，并且更改了游戏的 
+it is not signed and changes the game's code patches (patches.tsv): only a signed kit may change them	它未签名，并且更改了游戏的代码补丁（patches.tsv）：只有已签名的套件才能更改它们
+its colour designs	它的配色设计
+its controller layout names no game	它的控制器布局未指定任何游戏
+its controller settings were not kept: 	它的控制器设置未保留： 
+its editor background	它的编辑器背景
+its end	它的结尾
+its folder	它的文件夹
+its frame rate (	它的帧率（
+its game.tsv has a control character (U+%04X) that would end a line for the packer	它的 game.tsv 含有一个控制字符（U+%04X），打包器会将其视为行尾
+its game.tsv is not UTF-8 text	它的 game.tsv 不是 UTF-8 文本
+its index row has 	它的索引行包含 
+its job is 	它的作业状态为 
+its other games	它的其他游戏
+its skin 	它的皮肤 
+larger than 16 MB	大于 16 MB
+larger than 256 KiB	大于 256 KiB
+larger than 40 MB	大于 40 MB
+larger than 8388608 bytes	大于 8388608 字节
+left as they are: 	保持原样： 
+left out	未纳入
+libpeanuts_pack.so is missing from this APK, which every build carries (peanuts-docs/development/rust.md): 	此 APK 缺少 libpeanuts_pack.so，而每个构建都应包含它（peanuts-docs/development/rust.md）： 
+looked in	查找位置
+made by	制作者
+memory level	内存级别
+mod arguments	模组参数

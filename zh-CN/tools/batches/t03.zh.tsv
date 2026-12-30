@@ -1,0 +1,200 @@
+Kits for the next app too	也获取下一版应用的套件
+Kits wait	套件会等待
+LSFG (needs your Lossless.dll)	LSFG（需要你的 Lossless.dll）
+LSFG is ported from Eden (GPL-3.0-or-later) and uses your own Lossless.dll, which is never part of the app. ZeroFG by hy300leosquizz and the ZeroFG contributors (Apache-2.0).	LSFG 移植自 Eden（GPL-3.0-or-later），并使用你自己的 Lossless.dll，该文件永远不会包含在应用中。ZeroFG 由 hy300leosquizz 和 ZeroFG 贡献者开发（Apache-2.0）。
+Last time	上次
+Let the game decide	让游戏决定
+Light tick	轻点振动
+Link again to send reports	再次关联即可发送报告
+Link this user to peanuts-native.dev first: Settings, App, Account.	请先将此用户关联到 peanuts-native.dev：设置 › 应用 › 账户。
+Link this user to peanuts-native.dev to send reports. It takes one sign-in.	将此用户关联到 peanuts-native.dev 即可发送报告，只需登录一次。
+Link to peanuts-native.dev	关联到 peanuts-native.dev
+Linked as 	已关联为 
+Linking failed on this phone (	此手机上的关联失败 (
+Linking is not available right now. Try again later.	关联功能目前不可用，请稍后重试。
+Linking is not available yet.	关联功能尚不可用。
+Links this user to an account on peanuts-native.dev: you approve a code there, and the app can then send your reports and logs. Unlink removes the link from this phone and the site.	将此用户关联到 peanuts-native.dev 上的账户：你在该网站批准一个代码后，应用即可发送你的报告和日志。解除关联会从本手机和网站上移除这一关联。
+Local or unsigned	本地或未签名
+Local or unsigned kit requires explicit user confirmation before installation.	本地或未签名的套件需要用户在安装前明确确认。
+Log over the game	游戏上方的日志
+Look for new kits	查找新套件
+Looking at GitHub	正在查看 GitHub
+Looking for a signed kit of this game	正在寻找此游戏的已签名套件
+Looking for a signed one of this game	正在为此游戏寻找已签名套件
+Looking what is new	正在查看新内容
+Lower is faster and softer. The 3D picture changes at the next start.	数值越低，速度越快、画面越柔和。3D 画面会在下次启动时改变。
+Lower is faster.	数值越低，速度越快。
+Lower saves battery and heat.	数值越低，越省电、发热越少。
+Macro: tap a step to change it	宏：点按步骤即可修改
+Makes the picture look like an old screen.	让画面看起来像老式屏幕。
+Making its settings ready	正在准备其设置
+Memory in use	已用内存
+Memory of the game	游戏内存
+Menu by davdxpx	菜单由 davdxpx 制作
+Menu opens as	菜单打开方式
+Migration cancelled.	迁移已取消。
+Motion detail	运动细节
+Move the picture and the companion where you want them.	将画面和伴侣移到你想要的位置。
+Move the point to set your own limit.	移动圆点以设置你自己的上限。
+Move, resize and hide each button over the game.	在游戏画面上移动、调整大小并隐藏各个按钮。
+Moves the limit a step every 30 seconds so the battery lasts that long. For this session.	每 30 秒将上限调整一档，使电量足够支撑到设定的时长。仅对本次会话生效。
+My games	我的游戏
+Native kit operation failed	原生套件操作失败
+Native trust verifier is unavailable: 	原生信任验证器不可用： 
+Needs a newer app	需要更新版应用
+Needs app 	需要应用 
+Needs internet	需要联网
+Needs newer app	需要更新版应用
+Never drops to 30 by itself. May slow down in heavy scenes.	不会自行降至 30 fps。在复杂场景中可能会变慢。
+New games and fixes come as small build kits, without an app update. The app asks before it changes a game.	新游戏和修复以小型的构建套件形式提供，无需更新应用。应用在更改游戏前会先询问。
+New games and fixes come as small build kits, without an app update: once a day on Wi-Fi, from peanuts-kits on GitHub. Every kit is signed, and the app asks before it changes a game.	新游戏和修复以小型的构建套件形式提供，无需更新应用：每天一次，通过 Wi-Fi 从 GitHub 上的 peanuts-kits 获取。每个套件都经过签名，应用在更改游戏前会先询问。
+New kit for 	新套件，适用于 
+New kits	新套件
+New kits and updates, once a day	每天一次获取新套件和更新
+New version	新版本
+Newer app required	需要更新版应用
+Next in line	排在下一个
+No DLC	无 DLC
+No app on this device opens web pages.	此设备上没有能打开网页的应用。
+No browser could open it: go to 	没有浏览器能打开它：请前往 
+No browser here. The report is copied.	此处没有浏览器。报告已复制。
+No build kit for this game yet	此游戏尚无构建套件
+No build kit for this game yet.	此游戏尚无构建套件。
+No checksum, not installable	没有校验和，无法安装
+No companion for this game yet	此游戏尚无伴侣
+No companion for this game yet.	此游戏尚无伴侣。
+No game with that name	没有该名称的游戏
+No games yet	尚无游戏
+No internet. This is what is on this device.	没有网络连接。以下是此设备上现有的内容。
+No kit update found.	未找到套件更新。
+No legacy kit data found.	未找到旧版套件数据。
+No numbers over the game.	游戏上方不显示数值。
+No reports here yet.	这里还没有报告。
+No room for this: a screen takes at most 24 buttons, sticks and D-pads, and each button that a turbo or macro presses counts too	空间不足：一块屏幕最多可放置 24 个按钮、摇杆和十字键，连发或宏所按的每个按钮也计入其中
+Nobody has told us of a run on Android yet.	还没有人告诉我们它在 Android 上的运行情况。
+Nobody wrote down on which GPU.	没有人记录使用的是哪款 GPU。
+Not a save folder	不是存档文件夹
+Not checked yet	尚未检查
+Not downloaded. 	未下载。 
+Not enough space for 	空间不足，无法容纳 
+Not learning	未启用学习
+Not linked	未关联
+Not linked. Link this user to send reports to peanuts-native.dev	未关联。请关联此用户，以便向 peanuts-native.dev 发送报告
+Not on this device yet	尚不在此设备上
+Not removed	未移除
+Not reviewed	未审核
+Not saved	未保存
+Not shared	未分享
+Not tried yet: 	尚未尝试： 
+Notes: what you did, what you saw	备注：你做了什么、看到了什么
+Nothing from a file	没有来自文件的套件
+Nothing holds it back.	没有任何因素拖慢它。
+Nothing is downloaded. You can turn it on later in Settings, under App.	不会下载任何内容。你稍后可以在设置 › 应用中开启。
+Nothing is looked for or downloaded by itself	不会自动查找或下载任何内容
+Nothing on this device was changed.	此设备上的内容未发生任何更改。
+Nothing pressed, so nothing changed	未按下任何按键，因此没有任何更改
+Nothing to do	无需处理
+Nothing to do yet.	暂时无需处理。
+Nothing to show yet	暂无可显示的内容
+Nothing waits	没有需要等待的套件
+Now: off.	现在：已关闭。
+Objects, characters, water or sky are black, missing or invisible	物体、角色、水面或天空发黑、缺失或不可见
+Off, on a handheld with its own controls On	关闭；自带控制器的掌机上为开启
+Off, they load on Wi-Fi only	关闭；它们仅在 Wi-Fi 下加载
+Off. When it is on, the newest 10 stay, and those you keep for good.	已关闭。开启后，最新的 10 份备份会保留，你选择永久保留的也会一直保留。
+Often new shaders. They get fewer the longer you play.	通常是新的着色器。玩得越久，出现得越少。
+Older .zip	旧版 .zip
+On peanuts-kits you can ask for a signed kit. Nothing on this device was changed.	你可以在 peanuts-kits 请求已签名的套件。此设备上的内容没有任何更改。
+On peanuts-native.dev, sign in and enter this code. Open in browser fills it in for you; on another phone or a PC, go to 	在 peanuts-native.dev 上登录并输入此代码。「在浏览器中打开」会为你自动填写；在另一部手机或电脑上，请前往 
+On the second screen while you play, from Settings, App.	游玩时在第二屏幕上显示，可在设置 › 应用中开启。
+On the second screen, a TV or beside the game	在第二屏幕、电视或游戏旁
+Once a day on Wi-Fi, from peanuts-kits on GitHub	每天一次，通过 Wi-Fi 从 GitHub 上的 peanuts-kits 获取
+Once so far	目前只出现过一次
+One moment, the game has to draw first.	请稍等，游戏必须先绘制画面。
+Only gentle fades. The same setting as in the app.	仅使用柔和的淡入淡出。与应用中的设置相同。
+Only my games	仅我的游戏
+Only the menus or the opening	只能进入菜单或开场
+Only this file. The app asks for each one	仅此文件。每份文件都会单独询问
+Only when I ask	仅在我要求时
+Open in browser	在浏览器中打开
+Open peanuts-kits	打开 peanuts-kits
+Open the form	打开表单
+Opens Performance, where the limit and the resolution are.	打开性能页面，帧率上限和分辨率都在那里。
+Opens as	打开方式
+Other (say when in the notes)	其他（请在备注中说明何时）
+Overlaps with saves folder	与存档文件夹重叠
+Overlay lines	覆盖层显示项
+PEAK HEAT	峰值发热
+Pages for your games beside them, or in the in-game menu	为你的游戏提供页面，显示在游戏旁或游戏内菜单中
+Pages for your games on the second screen	在第二屏幕上显示你的游戏页面
+Peak heat	峰值发热
+Peanuts Native is a fork of Banana Native by moceure (GPL-3.0), which is based on nxnative by seedds. Companions run on the Eden Duo runtime. LSFG from Eden (GPL-3.0). ZeroFG by hy300leosquizz and the ZeroFG contributors (Apache-2.0).	Peanuts Native 是 moceure 的 Banana Native（GPL-3.0）的分支，后者基于 seedds 的 nxnative。伴侣运行于 Eden Duo 运行时。LSFG 来自 Eden（GPL-3.0）。ZeroFG 由 hy300leosquizz 和 ZeroFG 贡献者开发（Apache-2.0）。
+Peanuts Native uses .pnk kits now, and there is a signed one for this game.	Peanuts Native 现已使用 .pnk 套件，而且此游戏已有已签名的套件。
+Peanuts session 	Peanuts 会话 
+Performance overlay	性能覆盖层
+Phone's language	手机的语言
+Pick a .pnk kit archive. Raw profile.bin files are compiled automatically inside the app.	选择 .pnk 套件压缩包。原始 profile.bin 文件会在应用内自动编译。
+Pick another file	选择其他文件
+Pick each line yourself.	自行选择每一行。
+Picture quality	画质
+Playable and Won't start reports need a log, and this game has none yet.	“可玩”和“无法启动”的报告需要日志，而此游戏目前还没有日志。
+Power, beside the battery	电源（显示在电池旁）
+Press the button for 	请按下按键以设置 
+Pressed while you hold it (default)	按住时保持按下（默认）
+Pull down or tap Refresh to ask again.	下拉或点按刷新以再次查询。
+Putting it beside the game	正在将其放到游戏旁
+Putting it in place	正在应用更改
+Putting the kit in place	正在安装套件
+Qualcomm's driver	Qualcomm 的驱动
+Quick fall	快速下降
+Quick rise	快速上升
+Reading its settings and shader lists	正在读取其设置和着色器列表
+Reading the DLC you picked	正在读取你选择的 DLC
+Reading the file	正在读取文件
+Reads and checks .pnk build kits	读取并检查 .pnk 构建套件
+Reduced motion	减弱动态效果
+Remembers the effects a game uses while you play and makes them ready before its next start. From the second start on, objects no longer show up late because of them. A game can have its own choice: the Peanuts tab of the in-game menu.	会记住游戏在游玩时使用的效果，并在下次启动前将它们准备好。从第二次启动开始，物体就不会再因为这些效果而延迟出现。每个游戏都可以单独选择：游戏内菜单的 Peanuts 标签页。
+Remote delegations.toml exceeds 4 MiB limit.	远程 delegations.toml 超过 4 MiB 上限。
+Remote feed downloads are turned off.	远程订阅源下载已关闭。
+Remote revocations.toml exceeds 4 MiB limit.	远程 revocations.toml 超过 4 MiB 上限。
+Remote trust serial rollback refused.	远程信任序列回滚被拒绝。
+Remote trust update was refused.	远程信任更新被拒绝。
+Remove step 	移除步骤 
+Remove this kit?	要移除此套件吗？
+Report updates from peanuts-native.dev	来自 peanuts-native.dev 的报告更新
+Reports to peanuts-native.dev	发送至 peanuts-native.dev 的报告
+Requires a newer app version.	需要更新版应用。
+Requires app version 	需要应用版本 
+Restart the game to apply this.	请重启游戏以应用此更改。
+Right now	当前状态
+Runs best with 	最佳运行搭配： 
+Runs well	运行良好
+Runs well, getting warm	运行良好，稍微发热
+SHA-256 mismatch	SHA-256 不匹配
+Samsung's driver	Samsung 的驱动
+Save folder overlaps game	存档文件夹与游戏重叠
+Save folder overlaps game files	存档文件夹与游戏文件重叠
+Save picture	保存图片
+Save timeline	存档时间线
+Saves (not saved, lost, or will not load)	存档（未保存、丢失或无法加载）
+Search for a game	搜索游戏
+Send a report	发送报告
+Send report to peanuts-native.dev	向 peanuts-native.dev 发送报告
+Sends a report with the newest log of a game run to peanuts-native.dev, after you say how the game runs. A user not linked yet links first, with one sign-in.	在你说明游戏运行情况后，会将最新一份游戏运行日志连同报告发送到 peanuts-native.dev。尚未关联的用户会先关联，只需登录一次。
+Sent: the game (	已发送：游戏 (
+Session card	会话卡片
+Sets the frame rate limit, as Performance does, and keeps it for this game.	与性能页面一样设置帧率上限，并为此游戏保留该设置。
+Share log sends the log of that run, which says more.	分享日志会发送那次运行的日志，其中有更多信息。
+Share or send	分享或发送
+Share or send gives the log of that run, which says more, to peanuts-native.dev or another app.	分享或发送会把那次运行的日志发送到 peanuts-native.dev 或其他应用，日志里有更多信息。
+Share text	分享文本
+Share the session card	分享会话卡片
+Sharpens the picture after upscaling.	超分后锐化画面。
+Short stutters	短暂卡顿
+Show my device	显示我的设备
+Show the companion	显示伴侣
+Signed build kits	已签名的构建套件
+Signed by peanuts-kits	由 peanuts-kits 签名
+Signed kit	已签名套件
+Signed kit 	已签名套件 
+Skip this version	跳过此版本

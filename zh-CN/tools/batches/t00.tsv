@@ -1,0 +1,200 @@
+ fps limit
+Controller layout
+Frame generation options
+How does it run?
+Left looks right in games
+My reports
+Report how it runs…
+Report updates
+Screen filter
+Send log
+Send report
+Style and position
+The build kit changed: build the game again.
+Up looks down in games
+app 0.2.3-zh.1
+mod kit 
+not built
+patch_nso.py nso.py nso_code.py nso_asm.py nso_match.py sdk_patches.py ue_cvar.py ue_malloc.py fps_target.py ue_region.py loader_census.py
+yyyy-MM-dd HH:mm
+yyyy-MM-dd HH:mm:ss
+yyyy-MM-dd HH:mm:ss.SSS
+，Android 
+ %,d of its %,d shaders could not be made, so some effects may not show. Its build log lists them.
+ %,d of the shaders it makes while it runs were not made in the build, so some effects may not show.
+ (Android's threshold 
+ (a newer build kit: 
+ (heat pause 
+ Another GPU driver may have it: pick one in Settings › GPU driver, then tap Retry.
+ Dump that file again from your console with a common ticket, then build the game again.
+ Everything is up to date.
+ GiB，Android SDK 
+ GiB；Android SDK 
+ It runs with 
+ It took 
+ Its file may hold the update of another region or edition, which has another title ID, or it was replaced since. On the game's page, tap Update and pick this game's own update, or No update, then build again.
+ MB free, 
+ MB needed)
+ MB, available 
+ MB, free 
+ MB, pid 
+ MB, rss 
+ MB, swap 
+ Please write under notes what goes wrong.
+ The app needs the ticket to read the game's data, and it was left out when the file was made. Dump that file again from your console with its ticket, then build the game again.
+ Untested on this game.
+ a second
+ again from your game files, with the DLC found now, then builds the game again. It takes about 25 minutes, in the background.\n\nDeleted: the .nup that is there now (
+ and enter the code.
+ applies to 
+ are kept)
+ are kept]\n\n
+ are missing. 
+ before compression
+ build kits, 
+ builds the game
+ button changed
+ buttons changed
+ bytes, the segment 
+ carries the ABI 
+ checked (SHA-256 
+ controller layouts for this game
+ could not be read (
+ could not be sent.
+ counts its turbo over a time outside 1 to 
+ declares shader sets but placed no shader_map.tsv
+ did not come: 
+ did not finish, or the file was deleted.
+ earlier kills: 
+ escape needs 
+ folder (
+ folder overlaps with your saves folder (
+ for Wi-Fi.
+ for the same game.
+ fps on average
+ fps on average this run), 
+ fps. From the next start the game decides.
+ free in 
+ free of 
+ from its exefs folder.\nTechnical: 
+ has a centre that is neither on nor off
+ has a shape outside 50 to 150 %
+ has a ticket that works only on the console it was made for, so 
+ has a turbo outside 0 to 
+ has no ticket in it, so 
+ here, at full game speed.
+ hex digits
+ in month 
+ in zip
+ installed already
+ installed already; not checked for a newer version: 
+ is DLC for another title (
+ is a converted layout, not a Peanuts .pnc
+ is an update for another title (
+ is available to install.
+ is available. A rebuild is required.
+ is available. Rebuilding game code is required.
+ is available. Rebuilding shaders is required.
+ is available. The app says after the download if the game has to be built again.
+ is damaged, so 
+ is damaged: 
+ is gone, and 
+ is installed; this file replaces it.
+ is missing its shader map. Reinstall or update the kit, then tap Retry.
+ is missing: an update of the pack was stopped part way, or the file was deleted). Prepare again finishes it (a few minutes; shaders are kept).
+ is missing: the rewrite of 
+ is not allowed
+ is not an update of this game, so 
+ is not built yet. The companion shows once you have built the game.
+ is not in the remote manifest; the installed .pnk kit builds the game
+ is not in your library yet. The kit is used once you add the game.
+ is of game 
+ is of version 
+ is out
+ is ready. Close the game first
+ is ready. No rebuild required.
+ is set
+ is too large for peanuts-native.dev. The report waits; send a new one with a shorter run's log.
+ is with its mod now. The game's Mods & Cheats offers it.
+ kept as-is, 
+ kept this session, the last one 
+ kit is ready to install or update.
+ kits are here already and can be used.
+ kits are on this device (
+ kits are ready to install or update.
+ kits could not be downloaded
+ kits wait
+ legacy kit entries (
+ lines read. Android's buffer is shared by every app and on a busy phone reaches back only minutes; the build's own log (build/) is the full record.\n
+ master code
+ matched feed, 
+ min ago)
+ minutes ago
+ more than this device has free. 
+ names no main module
+ needing rebuild).
+ needs a `modules` table
+ neither stays on after a tap nor does not
+ new while playing
+ no data). Copy or dump the game again, then import it again.
+ not downloaded: 
+ not found
+ not kept: 
+ not now
+ not updated: 
+ of its parts has
+ of its parts have
+ of kits.
+ of the parts the split read have no data (first: 
+ off, or remove 
+ on game version 
+ on the USB controller's motors
+ on this device
+ on your GPU
+ once, then 
+ or newer
+ or newer.
+ overlaps with the game files (
+ placed (
+ played by one tap
+ presses a second
+ read by Peanuts
+ require a newer app version.
+ requires a newer app version.
+ rows in game.tsv, which change the game's code or write into its memory: only a signed kit may change them
+ signed kits for files of yours
+ since (
+ so game files were not copied; copy them manually or pick a separate save folder for each game.
+ stays as it is
+ stays on this device, and you can go back to it under its versions.
+ step (
+ stopped. A game file is damaged: 
+ takes the place of 
+ than last time
+ times while building 
+ to play it. Your saves are kept, and what did not change is not made again.
+ translator calls
+ until you tap it again
+ updates metadata only. No rebuild required.
+ updating to 
+ uses kit 
+ uses the kit from the file.
+ waits for app 
+ waits for the next app
+ was not sent: 
+ were not compared with its kit (
+ were ready before the start, 
+ while you hold it
+ with another driver
+ with game version 
+ with its mods
+ yet. Build takes 
+# BUILD_ID
+# The amiibo of
+# The app's own logcat lines (Android shows an app only its own) of the tags 
+# build kit history
+# build kit index
+# build kits
+# build kits\tformat 1\tapp 0.2.3-zh.1\n
+# logcat could not be read: 
+# mncf-check/2
